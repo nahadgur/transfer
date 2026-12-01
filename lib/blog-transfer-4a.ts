@@ -1,4 +1,10 @@
 import type { BlogPost } from './blog-data'
+import { MPESA_TARIFF_POSTER_URL, MPESA_TARIFF_URL, mpesaConsumerTariffs } from './mpesa-consumer-tariffs'
+
+const formatTariffAmount = (amount: number) => amount.toLocaleString('en-KE')
+const consumerTariffRows = mpesaConsumerTariffs.map(({ min, max, send, agent }) =>
+  `<tr><th scope="row">${formatTariffAmount(min)}–${formatTariffAmount(max)}</th><td>${send || 'Free'}</td><td>${agent ?? 'Not available'}</td></tr>`
+).join('')
 
 export const blogTransfer4A: BlogPost[] = [
   {
@@ -6,7 +12,7 @@ export const blogTransfer4A: BlogPost[] = [
     title: 'M-Pesa Fees in Kenya: Sending, Withdrawals and Paybill Costs',
     slug: 'mpesa-charges-complete-fee-guide',
     metaTitle: 'M-Pesa Charges Kenya: Send, Withdraw & Paybill Guide',
-    metaDescription: 'Understand M-Pesa sending and withdrawal charges, Paybill fees and limits. Learn how to verify the actual tariff before confirming a transaction.',
+    metaDescription: 'See M-Pesa send and agent withdrawal charges by amount in Kenya, how Paybill fees differ, and what to check before paying.',
     category: 'Transfer',
     calculator: 'mpesa-calculator',
     relatedSlugs: [
@@ -15,15 +21,17 @@ export const blogTransfer4A: BlogPost[] = [
       'how-to-pay-kplc-nhif-nssf-via-mpesa',
     ],
     featuredImage: null,
-    content: `<p><strong>Reviewed October 2026.</strong> There is no single fee for all M-Pesa transactions. Sending to another wallet, withdrawing at an agent and paying a business use different tariff schedules. This guide explains how to verify the amount you will actually pay, without confusing retail tariffs with business or third-party Paybill charges.</p>
-<h2>Sending money to another M-Pesa user</h2><p>Safaricom generally calculates a transaction charge according to the amount and recipient type. Before approving a payment, review the displayed cost in the M-Pesa app or USSD flow. Rates and product eligibility may change. Use the <a href="/mpesa-calculator/">M-Pesa reference fee calculator</a> as a starting point, not a binding quote.</p>
-<h2>Withdrawing from an M-Pesa agent</h2><p>Agent cash withdrawals use a separate tariff and may have a different applicable amount range. Always check the amount available to withdraw, the charge shown on the confirmation screen and your account limits. Safaricom explains the withdrawal channels on its <a href="https://www.safaricom.co.ke/main-m-pesa/m-pesa-services/transactions/deposit-at-agent" rel="nofollow noopener" target="_blank">official M-Pesa transactions page</a>.</p>
+    content: `<p>Sending KSh 5,000 to a registered mobile wallet costs KSh 57. Withdrawing KSh 5,000 at an M-Pesa agent costs KSh 69. These are separate transactions: receiving money in your wallet does not automatically cash it out. Paybill charges depend on the biller.</p>
+<h2>M-Pesa send and agent withdrawal charges in Kenya</h2>
+<p>Reference table reviewed <time datetime="2026-12-01">1 December 2026</time> against <a href="${MPESA_TARIFF_POSTER_URL}">Safaricom’s printed consumer tariff</a> and recent published checks. See <a href="${MPESA_TARIFF_URL}">Safaricom’s charges page</a> and confirm the fee displayed before entering your PIN. This table covers domestic sends to registered mobile wallets and cash withdrawals at M-Pesa agents, not Paybill, ATM, international transfers or Fuliza.</p>
+<div class="overflow-x-auto"><table><caption>Consumer transaction charges in Kenyan shillings</caption><thead><tr><th scope="col">Amount (KSh)</th><th scope="col">Send (KSh)</th><th scope="col">Agent withdrawal (KSh)</th></tr></thead><tbody>${consumerTariffRows}</tbody></table></div>
+<p>For your exact amount, use the <a href="/mpesa-calculator">M-Pesa fee calculator</a>. If a recipient wants KSh 5,000 in cash, the withdrawal fee comes out of their wallet too. If you send more to cover it, check the sending fee again: the larger amount may cross a tariff band.</p>
 <h2>Paybill and Buy Goods transactions</h2><p>A Paybill payment is not automatically free. The customer's charge depends on the relevant business tariff and payment arrangement; businesses can bear charges in other arrangements. A bank deposit may also have bank-specific costs. Check the receiving organisation's current payment instructions and any charges shown before confirming. Do not use unverified Paybill numbers received through unsolicited messages.</p>
 <h2>How much money can you send?</h2><p>M-Pesa has published a maximum single-transaction value of KSh 250,000 and a daily transaction value limit of KSh 500,000 for ordinary accounts, subject to product and account restrictions. Confirm the active limits with Safaricom before moving large amounts. A transaction limit is not the same as the amount remaining available in your wallet.</p>
 <h2>Fuliza and borrowing costs</h2><p>Fuliza is a separate overdraft product and its access and maintenance fees cannot be inferred from ordinary send-money charges. Review the specific offer and terms in your Safaricom interface before borrowing. Interest, excise duty and maintenance fees can affect the total cost.</p>
 <h2>How to compare payment options</h2><ol><li>Identify the exact transaction type and recipient.</li><li>Enter the amount using the relevant official app or USSD menu.</li><li>Read the fee shown before entering your PIN.</li><li>For bank payments, check the receiving bank's fee as well.</li><li>Keep the confirmation message and transaction reference.</li></ol>
-<h2>Frequently asked questions</h2><h3>Are all M-Pesa Paybill payments free?</h3><p>No. The tariff depends on the receiving business's configuration, and some charges may be passed to the customer.</p><h3>Do fees stay constant all year?</h3><p>Not necessarily. Refer to Safaricom's currently published tariff and the charge presented at checkout.</p><h3>What is the largest single ordinary M-Pesa transfer?</h3><p>Safaricom has published KSh 250,000, subject to the conditions applicable to your account.</p><p><em>Last reviewed: 22 October 2026. For exact charges use the M-Pesa confirmation screen and Safaricom's current terms.</em></p>`,
-    lastReviewedAt: '2026-10-22',
+<h2>Frequently asked questions</h2><h3>Are all M-Pesa Paybill payments free?</h3><p>No. The tariff depends on the receiving business's configuration, and some charges may be passed to the customer.</p><h3>Do fees stay constant all year?</h3><p>Not necessarily. Refer to Safaricom's currently published tariff and the charge presented at checkout.</p><h3>What is the largest single ordinary M-Pesa transfer?</h3><p>Safaricom has published KSh 250,000, subject to the conditions applicable to your account.</p><p><em>Last reviewed: 1 December 2026. For exact charges use the M-Pesa confirmation screen and Safaricom's current terms.</em></p>`,
+    lastReviewedAt: '2026-12-01',
     },
 
   // ── Post 2: M-Pesa vs Airtel Money ──────────────────────────────────────
