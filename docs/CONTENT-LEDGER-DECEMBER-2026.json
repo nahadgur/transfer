@@ -17,13 +17,13 @@
     {
       "number": 2,
       "title": "How Much Are You Really Spending on M-Pesa Charges Every Month?",
-      "state": "deployment_pending",
+      "state": "needs_review",
       "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [
         "https://www.safaricom.co.ke/images/Downloads/Terms_and_Conditions_M-PESA_Statement.pdf",
         "https://safaricom.co.ke/personal/m-pesa/mpesa-charges"
       ],
-      "productionCommit": null,
+      "productionCommit": "2505ebdb65297550af207a5c0dcb92a825aeb85e",
       "date": "2026-12-03",
       "hub": "mpesa-charges",
       "photo": {
@@ -32,7 +32,8 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
       "number": 3,
@@ -289,13 +290,13 @@
     {
       "number": 31,
       "title": "How Much Does a 1% Exchange Rate Markup Actually Cost You?",
-      "state": "deployment_pending",
+      "state": "needs_review",
       "canonical": "https://www.transfer.co.ke/blog/one-percent-exchange-rate-markup-cost",
       "sources": [
         "https://wise.com/help/articles/2932395/whats-the-mid-market-exchange-rate",
         "https://www.centralbank.go.ke/financial-markets/"
       ],
-      "productionCommit": null,
+      "productionCommit": "2505ebdb65297550af207a5c0dcb92a825aeb85e",
       "date": "2026-12-03",
       "hub": "remittance",
       "photo": {
@@ -304,7 +305,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
       "number": 32,
@@ -399,13 +401,13 @@
     {
       "number": 42,
       "title": "Someone Says They Accidentally Sent Me Money. How Do I Check?",
-      "state": "deployment_pending",
+      "state": "needs_review",
       "canonical": "https://www.transfer.co.ke/blog/verify-accidental-mpesa-money-received",
       "sources": [
         "https://nc4.go.ke/protect-yourself/online/mobile-money",
         "https://www.safaricom.co.ke/images/Downloads/Terms_and_Conditions_M-PESA_Statement.pdf"
       ],
-      "productionCommit": null,
+      "productionCommit": "2505ebdb65297550af207a5c0dcb92a825aeb85e",
       "date": "2026-12-03",
       "hub": "mpesa-how-tos",
       "photo": {
@@ -414,7 +416,8 @@
         "license": "CC BY-SA 3.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG"
       },
-      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
       "number": 43,
@@ -545,14 +548,14 @@
     {
       "number": 57,
       "title": "What Happens When You Send Money After Your Bank's Daily Cut-Off Time?",
-      "state": "deployment_pending",
+      "state": "needs_review",
       "canonical": "https://www.transfer.co.ke/blog/bank-transfer-after-daily-cut-off-kenya",
       "sources": [
         "https://www.centralbank.go.ke/uploads/press_releases/862696061_Press%20Release%20-%20Extension%20of%20Operating%20Hours%20for%20Kenya%20Electronic%20Payment%20and%20Settlement%20System%20%28KEPSS%29.pdf",
         "https://www.bankofbarodakenya.co.ke/important-announcements",
         "https://pesalink.co.ke/for-me/how-to-use-pesalink"
       ],
-      "productionCommit": null,
+      "productionCommit": "2505ebdb65297550af207a5c0dcb92a825aeb85e",
       "date": "2026-12-03",
       "hub": "bank-transfers",
       "photo": {
@@ -561,7 +564,8 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
       },
-      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
       "number": 58,
@@ -719,14 +723,14 @@
     {
       "number": 75,
       "title": "What to Check Before Buying a Car That Is Still Under Finance",
-      "state": "deployment_pending",
+      "state": "needs_review",
       "canonical": "https://www.transfer.co.ke/blog/buying-a-car-under-finance-kenya",
       "sources": [
         "https://brs.go.ke/the-collateral-registry/",
         "https://ncbagroup.com/ke/faqs/",
         "https://app.ntsa.go.ke/eLogbooksensitization/"
       ],
-      "productionCommit": null,
+      "productionCommit": "2505ebdb65297550af207a5c0dcb92a825aeb85e",
       "date": "2026-12-03",
       "hub": "vehicle-logbook",
       "photo": {
@@ -735,7 +739,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
       "number": 76,
