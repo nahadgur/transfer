@@ -1,0 +1,948 @@
+{
+  "queue": "Pasted text(8).md",
+  "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
+  "dailyMaximum": 5,
+  "timezone": "Europe/London",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.",
+  "entries": [
+    {
+      "number": 1,
+      "title": "Read This Before Sending KSh 100,000 Through M-Pesa",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 2,
+      "title": "How Much Are You Really Spending on M-Pesa Charges Every Month?",
+      "state": "deployment_pending",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
+      "sources": [
+        "https://www.safaricom.co.ke/images/Downloads/Terms_and_Conditions_M-PESA_Statement.pdf",
+        "https://safaricom.co.ke/personal/m-pesa/mpesa-charges"
+      ],
+      "productionCommit": null,
+      "date": "2026-12-03",
+      "hub": "mpesa-charges",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg",
+        "author": "Fiona Graham",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+    },
+    {
+      "number": 3,
+      "title": "What Sending KSh 1,000 Every Day Through M-Pesa Could Cost You in a Year",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 4,
+      "title": "Is It Cheaper to Send Money Once a Week or Every Day?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 5,
+      "title": "Why Sending and Withdrawing Money Can Leave You Paying Twice",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 6,
+      "title": "How Much Could a Kenyan Family Save by Changing How They Use M-Pesa?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 7,
+      "title": "What Happens When Someone Sends You More Money Than Your M-Pesa Account Can Hold?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 8,
+      "title": "Why Your M-Pesa Balance Might Not Match What You Expected",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 9,
+      "title": "Is It Cheaper to Pay Your Rent Through M-Pesa or Bank Transfer?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 10,
+      "title": "How Much Do M-Pesa Charges Add to the Cost of Running a Household?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 11,
+      "title": "Should You Withdraw KSh 20,000 at Once or in Smaller Amounts?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 12,
+      "title": "What I'd Check Before Sending a Large Amount Through M-Pesa",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 13,
+      "title": "How to Work Out Your Annual Mobile Money Expenses",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 14,
+      "title": "Is Paying by M-Pesa Always Cheaper Than Paying by Card?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 15,
+      "title": "Why Small M-Pesa Charges Deserve More Attention Than You Give Them",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 16,
+      "title": "I Send £500 to Kenya Every Month. How Much Am I Losing in Transfer Costs?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 17,
+      "title": "What Happens When the Kenyan Shilling Strengthens Against the Dollar?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 18,
+      "title": "Should You Send Money to Kenya Every Month or Every Three Months?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 19,
+      "title": "How Much Could a Kenyan Living in America Save by Comparing Transfer Providers?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 20,
+      "title": "Why Your Family in Kenya Might Receive Less Money Than You Expected",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 21,
+      "title": "What Sending Money to Kenya for Ten Years Could Cost You in Fees",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 22,
+      "title": "Should Kenyans Living Abroad Keep Their Savings in Shillings or Foreign Currency?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 23,
+      "title": "What I'd Check Before Sending My Life Savings Back to Kenya",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 24,
+      "title": "How to Send Money to Kenya When Your Parents Don't Have a Bank Account",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 25,
+      "title": "What Happens When Your Family Needs Money in Kenya Over the Weekend?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 26,
+      "title": "Is It Better to Send Money Directly to a Kenyan School or to a Family Member?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 27,
+      "title": "How to Send Money Home Without Losing Track of What You've Sent",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 28,
+      "title": "What to Consider Before Sending Money to Build a House in Kenya",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 29,
+      "title": "Why Your First International Money Transfer Could Cost More Than Expected",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 30,
+      "title": "How Kenyans Working in the UAE Can Compare the True Cost of Sending Money Home",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 31,
+      "title": "How Much Does a 1% Exchange Rate Markup Actually Cost You?",
+      "state": "deployment_pending",
+      "canonical": "https://www.transfer.co.ke/blog/one-percent-exchange-rate-markup-cost",
+      "sources": [
+        "https://wise.com/help/articles/2932395/whats-the-mid-market-exchange-rate",
+        "https://www.centralbank.go.ke/financial-markets/"
+      ],
+      "productionCommit": null,
+      "date": "2026-12-03",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+    },
+    {
+      "number": 32,
+      "title": "Why Two People Sending £1,000 to Kenya Can Receive Different Amounts",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 33,
+      "title": "What Happens When the Exchange Rate Changes During Your Money Transfer?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 34,
+      "title": "Should You Accept a Guaranteed Exchange Rate When Sending Money to Kenya?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 35,
+      "title": "How to Compare an Introductory Transfer Offer With the Normal Rate",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 36,
+      "title": "Why the Exchange Rate You See on Google May Not Be the Rate You Receive",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 37,
+      "title": "What a Difference of Five Shillings per Dollar Means on a $10,000 Transfer",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 38,
+      "title": "When Paying a Transfer Fee Could Leave Your Family With More Money",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 39,
+      "title": "How Much Could You Lose Converting Dollars to Shillings and Back Again?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 40,
+      "title": "What Happens When an International Transfer Passes Through Multiple Banks?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 41,
+      "title": "I've Sent Money to the Wrong M-Pesa Number. What Should I Do?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 42,
+      "title": "Someone Says They Accidentally Sent Me Money. How Do I Check?",
+      "state": "deployment_pending",
+      "canonical": "https://www.transfer.co.ke/blog/verify-accidental-mpesa-money-received",
+      "sources": [
+        "https://nc4.go.ke/protect-yourself/online/mobile-money",
+        "https://www.safaricom.co.ke/images/Downloads/Terms_and_Conditions_M-PESA_Statement.pdf"
+      ],
+      "productionCommit": null,
+      "date": "2026-12-03",
+      "hub": "mpesa-how-tos",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-Pesa_Kenyan_Kiosk.JPG",
+        "author": "Realt0n12",
+        "license": "CC BY-SA 3.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG"
+      },
+      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+    },
+    {
+      "number": 43,
+      "title": "My M-Pesa Transaction Says Successful but the Recipient Hasn't Received Anything",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 44,
+      "title": "I've Paid the Wrong Paybill Number. Can I Get My Money Back?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 45,
+      "title": "How to Spot a Fake M-Pesa Payment Confirmation",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 46,
+      "title": "Why I'd Never Release Goods Based on a Customer's M-Pesa Screenshot Alone",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 47,
+      "title": "Someone Is Asking Me to Send Money to Unlock an International Transfer",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 48,
+      "title": "My International Money Transfer Has Been Delayed for Three Days",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 49,
+      "title": "What Happens When You Send Money to a Closed Kenyan Bank Account?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 50,
+      "title": "What Evidence Should You Keep After Sending a Large Amount of Money?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 51,
+      "title": "How to Verify a Kenyan Bank Account Before Sending Money",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 52,
+      "title": "What Happens When Someone Uses Your Identity to Receive Money?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 53,
+      "title": "My Bank Has Frozen an Incoming International Transfer. What Should I Do?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 54,
+      "title": "Why Your Money Transfer Provider Might Ask Where Your Money Came From",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 55,
+      "title": "How to Complain When a Money Transfer Company Has Lost Your Money",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 56,
+      "title": "How Much Could a Kenyan Business Save by Reviewing Its Bank Transfer Charges?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 57,
+      "title": "What Happens When You Send Money After Your Bank's Daily Cut-Off Time?",
+      "state": "deployment_pending",
+      "canonical": "https://www.transfer.co.ke/blog/bank-transfer-after-daily-cut-off-kenya",
+      "sources": [
+        "https://www.centralbank.go.ke/uploads/press_releases/862696061_Press%20Release%20-%20Extension%20of%20Operating%20Hours%20for%20Kenya%20Electronic%20Payment%20and%20Settlement%20System%20%28KEPSS%29.pdf",
+        "https://www.bankofbarodakenya.co.ke/important-announcements",
+        "https://pesalink.co.ke/for-me/how-to-use-pesalink"
+      ],
+      "productionCommit": null,
+      "date": "2026-12-03",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Equity_Center.jpg",
+        "author": "Equity Bank",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
+      },
+      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+    },
+    {
+      "number": 58,
+      "title": "Should You Pay Your Employees Through M-Pesa or Bank Transfer?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 59,
+      "title": "What Happens When a Customer Sends Money to Your Personal Account Instead of Your Business Account?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 60,
+      "title": "How to Compare the Total Cost of Paying 20 Employees in Kenya",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 61,
+      "title": "Why Your Supplier Might Receive Less Money Than You Sent",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 62,
+      "title": "What Kenyan Freelancers Should Check Before Accepting Payments From Overseas",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 63,
+      "title": "How Much Could Currency Conversion Cost a Kenyan Business Paying Chinese Suppliers?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 64,
+      "title": "What Happens When an Overseas Customer Pays Your Invoice in the Wrong Currency?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 65,
+      "title": "How to Keep Track of Customer Payments Across M-Pesa and Multiple Bank Accounts",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 66,
+      "title": "Should Your Kenyan Business Accept Payments in Dollars?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 67,
+      "title": "How to Calculate What You'll Actually Receive From a $1,000 International Invoice",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 68,
+      "title": "What Happens When a Customer Disputes a Payment They've Already Made?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 69,
+      "title": "How to Compare Settlement Times When Choosing a Payment Provider for Your Kenyan Business",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 70,
+      "title": "What I'd Check Before Paying a New Overseas Supplier",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 71,
+      "title": "Read This Before Paying for a Second-Hand Car in Kenya",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 72,
+      "title": "My Car Is Still Registered in the Previous Owner's Name. What Should I Do?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 73,
+      "title": "What Happens if the Person Who Sold You a Car Refuses to Transfer Ownership?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 74,
+      "title": "Can You Transfer Ownership of a Vehicle When the Registered Owner Has Died?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 75,
+      "title": "What to Check Before Buying a Car That Is Still Under Finance",
+      "state": "deployment_pending",
+      "canonical": "https://www.transfer.co.ke/blog/buying-a-car-under-finance-kenya",
+      "sources": [
+        "https://brs.go.ke/the-collateral-registry/",
+        "https://ncbagroup.com/ke/faqs/",
+        "https://app.ntsa.go.ke/eLogbooksensitization/"
+      ],
+      "productionCommit": null,
+      "date": "2026-12-03",
+      "hub": "vehicle-logbook",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "notes": "Source checked; worked financial examples explicitly hypothetical. Awaiting production and public URL verification."
+    },
+    {
+      "number": 76,
+      "title": "Can You Sell a Car in Kenya Before Transferring It Into Your Own Name?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 77,
+      "title": "What Happens When the Details on Your Logbook Don't Match Your Vehicle?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 78,
+      "title": "I've Sold My Car but the Buyer Hasn't Transferred Ownership",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 79,
+      "title": "What I'd Check Before Transferring Money to a Private Car Seller",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 80,
+      "title": "Can a Vehicle Ownership Transfer Be Reversed in Kenya?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 81,
+      "title": "Read This Before Sending a Deposit for a Plot of Land in Kenya",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 82,
+      "title": "What Does Buying a KSh 2 Million Plot Actually Cost After Transfer Expenses?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 83,
+      "title": "My Parents Want to Transfer Their Land Into My Name. What Should We Check?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 84,
+      "title": "What Happens When You Buy Land From Someone Who Isn't the Registered Owner?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 85,
+      "title": "What to Consider Before Transferring Land to Your Children",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 86,
+      "title": "What I'd Check Before Buying Land in Kenya While Living Abroad",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 87,
+      "title": "Can You Transfer Property in Kenya Before Paying Off the Mortgage?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 88,
+      "title": "What Happens When Several Family Members Inherit the Same Piece of Land?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 89,
+      "title": "My Land Seller Has Received the Money but Hasn't Transferred Ownership",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 90,
+      "title": "Why the Advertised Price of Kenyan Property Isn't the Only Number That Matters",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 91,
+      "title": "I've Bought a House in Kenya but the KPLC Account Is Still in the Seller's Name",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 92,
+      "title": "Who Is Responsible for Outstanding Electricity Bills When You Buy a Property?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 93,
+      "title": "What Happens to Your Mobile Money Account When You Change Networks?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 94,
+      "title": "What I'd Check Before Moving My Retirement Savings to Another Pension Provider",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 95,
+      "title": "Can Your Family Access Your M-Pesa Balance After You Die?",
+      "state": "queued",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 96,
+      "title": "The 2027 Kenya Money Transfer Cost Index",
+      "state": "hold_evidence",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 97,
+      "title": "We Compared the Cost of Sending KSh 10,000 Through Kenya's Major Payment Networks",
+      "state": "hold_evidence",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    },
+    {
+      "number": 98,
+      "title": "How Much Could Kenyan Families Abroad Save on Annual Remittance Costs?",
+      "state": "hold_evidence",
+      "canonical": null,
+      "sources": [],
+      "productionCommit": null,
+      "date": null
+    }
+  ]
+}

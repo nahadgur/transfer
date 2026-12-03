@@ -3,6 +3,7 @@ import type { BlogPost } from './blog-data'
 import { blogTransfer4A } from './blog-transfer-4a'
 import { blogTransfer4B } from './blog-transfer-4b'
 import { blogTransfer4C } from './blog-transfer-4c'
+import { blogTransferDec2026 } from './blog-transfer-dec2026'
 
 export type { BlogPost }
 
@@ -27,6 +28,7 @@ const HUB_MAP: Record<string, string> = {
 
 // Combined: new transfer posts first (appear as Featured), then existing tax posts.
 const rawPosts: BlogPost[] = [
+  ...blogTransferDec2026,
   ...blogTransfer4C,
   ...blogTransfer4B,
   ...blogTransfer4A,
