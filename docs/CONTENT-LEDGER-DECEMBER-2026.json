@@ -32,7 +32,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -83,11 +83,24 @@
     {
       "number": 8,
       "title": "Why Your M-Pesa Balance Might Not Match What You Expected",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/why-mpesa-balance-does-not-match",
+      "sources": [
+        "https://www.safaricom.co.ke/images/Downloads/Terms_and_Conditions_M-PESA_Statement.pdf",
+        "https://www.safaricom.co.ke/images/Downloads/fuliza-terms-and-conditions-new.pdf",
+        "https://nc4.go.ke/protect-yourself/online/mobile-money"
+      ],
+      "productionCommit": "14aebf4feb91c1b10ce3f34a361f8cbcada42faf",
+      "date": "2026-12-04",
+      "hub": "mpesa-how-tos",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg",
+        "author": "Fiona Graham",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
     },
     {
       "number": 9,
@@ -164,11 +177,23 @@
     {
       "number": 17,
       "title": "What Happens When the Kenyan Shilling Strengthens Against the Dollar?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/kenyan-shilling-strengthens-against-dollar",
+      "sources": [
+        "https://www.centralbank.go.ke/financial-markets/",
+        "https://www.centralbank.go.ke/forex/"
+      ],
+      "productionCommit": "14aebf4feb91c1b10ce3f34a361f8cbcada42faf",
+      "date": "2026-12-04",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
     },
     {
       "number": 18,
@@ -305,7 +330,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -416,7 +441,7 @@
         "license": "CC BY-SA 3.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -458,11 +483,24 @@
     {
       "number": 47,
       "title": "Someone Is Asking Me to Send Money to Unlock an International Transfer",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/pay-money-to-unlock-international-transfer-scam",
+      "sources": [
+        "https://nc4.go.ke/protect-yourself/online/mobile-money",
+        "https://www.fca.org.uk/consumers/money-transfer-scams",
+        "https://www.investor.gov/protect-your-investments/fraud/types-fraud/advance-fee-fraud"
+      ],
+      "productionCommit": "14aebf4feb91c1b10ce3f34a361f8cbcada42faf",
+      "date": "2026-12-04",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
+      },
+      "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
     },
     {
       "number": 48,
@@ -564,7 +602,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -739,7 +777,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -790,11 +828,24 @@
     {
       "number": 81,
       "title": "Read This Before Sending a Deposit for a Plot of Land in Kenya",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/before-paying-deposit-plot-land-kenya",
+      "sources": [
+        "https://lands.go.ke/issuance-search-certificate",
+        "https://ardhisasa.lands.go.ke/",
+        "https://eprocedures.investkenya.go.ke/procedure/117"
+      ],
+      "productionCommit": "14aebf4feb91c1b10ce3f34a361f8cbcada42faf",
+      "date": "2026-12-04",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
+      },
+      "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
     },
     {
       "number": 82,
@@ -907,11 +958,24 @@
     {
       "number": 94,
       "title": "What I'd Check Before Moving My Retirement Savings to Another Pension Provider",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/check-before-transferring-retirement-savings-kenya",
+      "sources": [
+        "https://www.rba.go.ke/faqs/saving-and-membership/",
+        "https://www.rba.go.ke/members-rights/",
+        "https://www.rba.go.ke/downloads/registered-schemes/"
+      ],
+      "productionCommit": "14aebf4feb91c1b10ce3f34a361f8cbcada42faf",
+      "date": "2026-12-04",
+      "hub": "pension-transfer",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
     },
     {
       "number": 95,
