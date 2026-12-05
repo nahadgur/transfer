@@ -32,7 +32,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Rechecked public URL on 5 December: still inaccessible.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -100,7 +100,7 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Rechecked public URL on 5 December: still inaccessible."
     },
     {
       "number": 9,
@@ -345,11 +345,23 @@
     {
       "number": 33,
       "title": "What Happens When the Exchange Rate Changes During Your Money Transfer?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/exchange-rate-changes-during-money-transfer",
+      "sources": [
+        "https://wise.com/help/articles/2448203/whats-a-guaranteed-rate",
+        "https://www.centralbank.go.ke/forex/"
+      ],
+      "productionCommit": "ffb8888962e2be64a1ebb25b86a020d563843109",
+      "date": "2026-12-05",
+      "hub": "remittance",
+      "deployment": "dpl_FLMA9YbuEa8JW5o62xaubNwuMrXt",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
     },
     {
       "number": 34,
@@ -532,11 +544,23 @@
     {
       "number": 51,
       "title": "How to Verify a Kenyan Bank Account Before Sending Money",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/verify-kenyan-bank-account-before-sending-money",
+      "sources": [
+        "https://pesalink.co.ke/index.php/for-me/how-to-use-pesalink",
+        "https://www.primebank.co.ke/faqs/"
+      ],
+      "productionCommit": "ffb8888962e2be64a1ebb25b86a020d563843109",
+      "date": "2026-12-05",
+      "hub": "bank-transfers",
+      "deployment": "dpl_FLMA9YbuEa8JW5o62xaubNwuMrXt",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Equity_Center.jpg",
+        "author": "Equity Bank",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
+      },
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
     },
     {
       "number": 52,
@@ -671,11 +695,23 @@
     {
       "number": 65,
       "title": "How to Keep Track of Customer Payments Across M-Pesa and Multiple Bank Accounts",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/track-customer-payments-mpesa-multiple-bank-accounts",
+      "sources": [
+        "https://business.safaricom.co.ke/products/m-pesa-business-till",
+        "https://www.kra.go.ke/news-center/public-notices/2071-on-boarding-of-non-vat-taxpayers-on-etims"
+      ],
+      "productionCommit": "ffb8888962e2be64a1ebb25b86a020d563843109",
+      "date": "2026-12-05",
+      "hub": "paybill-till",
+      "deployment": "dpl_FLMA9YbuEa8JW5o62xaubNwuMrXt",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
     },
     {
       "number": 66,
@@ -792,11 +828,23 @@
     {
       "number": 77,
       "title": "What Happens When the Details on Your Logbook Don't Match Your Vehicle?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/logbook-details-do-not-match-vehicle-kenya",
+      "sources": [
+        "https://serviceportal.ntsa.go.ke/",
+        "https://ntsa.go.ke/storage/downloads/1792069150_charter-english-2026-updated.pdf"
+      ],
+      "productionCommit": "ffb8888962e2be64a1ebb25b86a020d563843109",
+      "date": "2026-12-05",
+      "hub": "vehicle-logbook",
+      "deployment": "dpl_FLMA9YbuEa8JW5o62xaubNwuMrXt",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
     },
     {
       "number": 78,
@@ -980,11 +1028,23 @@
     {
       "number": 95,
       "title": "Can Your Family Access Your M-Pesa Balance After You Die?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/access-mpesa-balance-after-death-kenya",
+      "sources": [
+        "https://www.safaricom.co.ke/images/M-PESA_Next_of_Kin-Claim_Form.pdf",
+        "https://kenyalaw.org/akn/ke/act/1972/14/eng%402022-12-31"
+      ],
+      "productionCommit": "ffb8888962e2be64a1ebb25b86a020d563843109",
+      "date": "2026-12-05",
+      "hub": "mpesa-how-tos",
+      "deployment": "dpl_FLMA9YbuEa8JW5o62xaubNwuMrXt",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
+      },
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
     },
     {
       "number": 96,
