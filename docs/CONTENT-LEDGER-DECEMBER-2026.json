@@ -32,7 +32,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Rechecked public URL on 5 December: still inaccessible.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Rechecked public URL on 5 December: still inaccessible. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -100,7 +100,7 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Rechecked public URL on 5 December: still inaccessible."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Rechecked public URL on 5 December: still inaccessible. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 9,
@@ -193,7 +193,7 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 18,
@@ -268,7 +268,8 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
+      "notes": "Vercel production READY, verified alias www.transfer.co.ke, Next.js compiled and lint/type phase passed, static pages 114/114. Public article URLs and sitemap inaccessible through web retrieval; direct curl also failed DNS in execution environment. Blog index returned prior December 5 batch, not today's articles. Image source/credits checked; public rendered image, canonical, date, related links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified.",
+      "deployment": "dpl_CqX5dffBNzrjurG7FCV8s8L4JpAk"
     },
     {
       "number": 25,
@@ -342,7 +343,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -373,7 +374,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 34,
@@ -447,7 +448,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
+      "notes": "Vercel production READY, verified alias www.transfer.co.ke, Next.js compiled and lint/type phase passed, static pages 114/114. Public article URLs and sitemap inaccessible through web retrieval; direct curl also failed DNS in execution environment. Blog index returned prior December 5 batch, not today's articles. Image source/credits checked; public rendered image, canonical, date, related links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified.",
+      "deployment": "dpl_CqX5dffBNzrjurG7FCV8s8L4JpAk"
     },
     {
       "number": 41,
@@ -476,7 +478,7 @@
         "license": "CC BY-SA 3.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -515,7 +517,8 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
+      "notes": "Vercel production READY, verified alias www.transfer.co.ke, Next.js compiled and lint/type phase passed, static pages 114/114. Public article URLs and sitemap inaccessible through web retrieval; direct curl also failed DNS in execution environment. Blog index returned prior December 5 batch, not today's articles. Image source/credits checked; public rendered image, canonical, date, related links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified.",
+      "deployment": "dpl_CqX5dffBNzrjurG7FCV8s8L4JpAk"
     },
     {
       "number": 46,
@@ -546,7 +549,7 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 48,
@@ -594,7 +597,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
       },
-      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 52,
@@ -660,7 +663,7 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -681,7 +684,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
       },
-      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
+      "notes": "Vercel production READY, verified alias www.transfer.co.ke, Next.js compiled and lint/type phase passed, static pages 114/114. Public article URLs and sitemap inaccessible through web retrieval; direct curl also failed DNS in execution environment. Blog index returned prior December 5 batch, not today's articles. Image source/credits checked; public rendered image, canonical, date, related links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified.",
+      "deployment": "dpl_CqX5dffBNzrjurG7FCV8s8L4JpAk"
     },
     {
       "number": 59,
@@ -756,7 +760,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
       },
-      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 66,
@@ -858,7 +862,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit.",
+      "notes": "Production READY with www.transfer.co.ke alias and successful Next.js compilation, type checks and static generation. Public URL fetch attempts returned inaccessible; blog index returned stale pre-release content and sitemap could not be fetched. Image file sources and credits checked, but rendered article images, public canonical/date, hub listings and sitemap entries not independently verified. Do not republish or count as fully verified. Recheck these URLs before new selection on next run. Rechecked 4 December 2026: public article and sitemap fetch still inaccessible; production alias confirmed READY for prior ledger commit. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete.",
       "deployment": "dpl_CDRTMdVD2VQvA6oMmW8p9qe8PEhA"
     },
     {
@@ -889,7 +893,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
       },
-      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 78,
@@ -938,7 +942,7 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 82,
@@ -978,7 +982,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
       },
-      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
+      "notes": "Vercel production READY, verified alias www.transfer.co.ke, Next.js compiled and lint/type phase passed, static pages 114/114. Public article URLs and sitemap inaccessible through web retrieval; direct curl also failed DNS in execution environment. Blog index returned prior December 5 batch, not today's articles. Image source/credits checked; public rendered image, canonical, date, related links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified.",
+      "deployment": "dpl_CqX5dffBNzrjurG7FCV8s8L4JpAk"
     },
     {
       "number": 85,
@@ -1081,7 +1086,7 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
       },
       "deployment": "dpl_DZFGGjVBswRiGCVVYeywoinrmCnn",
-      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run."
+      "notes": "Article committed to main; Vercel state READY at ledger check. Public article URL requests failed, public blog/guide index returned stale content and sitemap could not be fetched. Source and image license metadata checked; rendered article, canonical, date, images and hub/sitemap listing not independently verified. Do not duplicate or count as fully verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 95,
@@ -1102,7 +1107,7 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
       },
-      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run."
+      "notes": "Committed to main; Next.js compile, lint/type phase and static generation 109/109 passed. Vercel state at ledger check: READY. Public article routes and sitemap could not be retrieved, blog index returned cached older content; image rendering, canonical, dates, live links and hub listing not independently verified. Do not duplicate or count as verified. Recheck public routes on next run. Recheck 6 December: blog index now lists all 15 previous titles; representative article and sitemap still inaccessible, so individual verification remains incomplete."
     },
     {
       "number": 96,
