@@ -252,11 +252,23 @@
     {
       "number": 24,
       "title": "How to Send Money to Kenya When Your Parents Don't Have a Bank Account",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/send-money-to-kenya-parents-without-bank-account",
+      "sources": [
+        "https://wise.com/help/articles/2932362/guide-to-kes-transfers",
+        "https://www.remitly.com/gb/en/providers-kenya/send-money-to-m-pesa",
+        "https://centralbank.go.ke/licensed_institution/licenced-money-remittance-providers-mrps/"
+      ],
+      "productionCommit": "b91b39cff1bcc75a1d97dea2303e6368c85aaf90",
+      "date": "2026-12-06",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg",
+        "author": "Fiona Graham",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
     },
     {
       "number": 25,
@@ -420,11 +432,22 @@
     {
       "number": 40,
       "title": "What Happens When an International Transfer Passes Through Multiple Banks?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/international-transfer-multiple-correspondent-banks",
+      "sources": [
+        "https://wise.com/help/articles/3KEJruODkhi59TZbSxO2xn/what-are-swift-correspondent-fees-when-sending-and-receiving-money",
+        "https://wise.com/help/articles/5Fwvk7KFzbTBohJiUu0Ryd/sending-with-swift"
+      ],
+      "productionCommit": "b91b39cff1bcc75a1d97dea2303e6368c85aaf90",
+      "date": "2026-12-06",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
     },
     {
       "number": 41,
@@ -477,11 +500,22 @@
     {
       "number": 45,
       "title": "How to Spot a Fake M-Pesa Payment Confirmation",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/spot-fake-mpesa-payment-confirmation",
+      "sources": [
+        "https://nc4.go.ke/protect-yourself/online/mobile-money",
+        "https://nc4.go.ke/threats/phishing"
+      ],
+      "productionCommit": "b91b39cff1bcc75a1d97dea2303e6368c85aaf90",
+      "date": "2026-12-06",
+      "hub": "mpesa-how-tos",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg",
+        "author": "Fiona Graham",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
     },
     {
       "number": 46,
@@ -632,11 +666,22 @@
     {
       "number": 58,
       "title": "Should You Pay Your Employees Through M-Pesa or Bank Transfer?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/pay-employees-mpesa-or-bank-transfer-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/2007/11/eng%402024-04-26",
+        "https://www.business.safaricom.co.ke/products/m-pesa-bulk"
+      ],
+      "productionCommit": "b91b39cff1bcc75a1d97dea2303e6368c85aaf90",
+      "date": "2026-12-06",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
     },
     {
       "number": 59,
@@ -916,11 +961,24 @@
     {
       "number": 84,
       "title": "What Happens When You Buy Land From Someone Who Isn't the Registered Owner?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/buying-land-from-non-registered-owner-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/2012/3/eng%402022-12-31",
+        "https://kenyalaw.org/akn/ke/act/ln/2017/278/eng%402024-04-25",
+        "https://lands.go.ke/issuance-search-certificate",
+        "https://lands.go.ke/land-transfers"
+      ],
+      "productionCommit": "b91b39cff1bcc75a1d97dea2303e6368c85aaf90",
+      "date": "2026-12-06",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
+      },
+      "notes": "Article committed to main. Pending Vercel build and public verification; do not duplicate. Sources and image attribution checked; image asset retrieval not independently confirmed."
     },
     {
       "number": 85,
