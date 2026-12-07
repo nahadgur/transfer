@@ -283,11 +283,23 @@
     {
       "number": 26,
       "title": "Is It Better to Send Money Directly to a Kenyan School or to a Family Member?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/pay-kenyan-school-directly-or-family-member",
+      "sources": [
+        "https://www.nationalbank.co.ke/ways-of-banking/school-fee-payment",
+        "https://wise.com/help/articles/2932362/guide-to-kes-transfers"
+      ],
+      "productionCommit": "3ddae78d611b102fc04ead44daaa747d66a9bb82",
+      "date": "2026-12-07",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Public_classroom.jpg",
+        "author": "Artelnjeru",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/02/Public_classroom.jpg"
+      },
+      "deployment": "dpl_8ucf3sC6vb37aK78qtebWRiVLZKF",
+      "notes": "Vercel production READY; Next.js compilation, lint/types phase and 119/119 static pages passed. Project domain verified. Public article URLs and sitemap inaccessible in retrieval after READY; blog index served older cached December 5 content. Rendered image, canonical, dates, live links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified."
     },
     {
       "number": 27,
@@ -572,11 +584,24 @@
     {
       "number": 50,
       "title": "What Evidence Should You Keep After Sending a Large Amount of Money?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/evidence-to-keep-after-large-money-transfer",
+      "sources": [
+        "https://www.swift.com/payments/what-unique-end-end-transaction-reference-uetr",
+        "https://myaccount.safaricom.co.ke/account/postpay-bill-payment",
+        "https://kenyalaw.org/akn/ke/act/2015/29"
+      ],
+      "productionCommit": "3ddae78d611b102fc04ead44daaa747d66a9bb82",
+      "date": "2026-12-07",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
+      },
+      "deployment": "dpl_8ucf3sC6vb37aK78qtebWRiVLZKF",
+      "notes": "Vercel production READY; Next.js compilation, lint/types phase and 119/119 static pages passed. Project domain verified. Public article URLs and sitemap inaccessible in retrieval after READY; blog index served older cached December 5 content. Rendered image, canonical, dates, live links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified."
     },
     {
       "number": 51,
@@ -620,11 +645,24 @@
     {
       "number": 54,
       "title": "Why Your Money Transfer Provider Might Ask Where Your Money Came From",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/why-transfer-provider-asks-source-of-funds",
+      "sources": [
+        "https://www.centralbank.go.ke/wp-content/uploads/2025/08/Guidance-on-Customer-Due-Diligence.pdf",
+        "https://wise.com/help/articles/pzAbygC8P76ls7RHw7Gko/how-do-i-prove-the-source-of-income-for-my-personal-account",
+        "https://wise.com/help/articles/2978014/can-i-use-my-bank-statement-as-a-source-of-funds/rjomdvqulz"
+      ],
+      "productionCommit": "3ddae78d611b102fc04ead44daaa747d66a9bb82",
+      "date": "2026-12-07",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "deployment": "dpl_8ucf3sC6vb37aK78qtebWRiVLZKF",
+      "notes": "Vercel production READY; Next.js compilation, lint/types phase and 119/119 static pages passed. Project domain verified. Public article URLs and sitemap inaccessible in retrieval after READY; blog index served older cached December 5 content. Rendered image, canonical, dates, live links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified."
     },
     {
       "number": 55,
@@ -690,11 +728,24 @@
     {
       "number": 59,
       "title": "What Happens When a Customer Sends Money to Your Personal Account Instead of Your Business Account?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/customer-pays-personal-account-instead-of-business",
+      "sources": [
+        "https://www.business.safaricom.co.ke/products/pochi-la-biashara",
+        "https://kenyalaw.org/akn/ke/act/2015/29",
+        "https://kenyalaw.org/akn/ke/act/1973/16/eng%402026-07-01"
+      ],
+      "productionCommit": "3ddae78d611b102fc04ead44daaa747d66a9bb82",
+      "date": "2026-12-07",
+      "hub": "paybill-till",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "deployment": "dpl_8ucf3sC6vb37aK78qtebWRiVLZKF",
+      "notes": "Vercel production READY; Next.js compilation, lint/types phase and 119/119 static pages passed. Project domain verified. Public article URLs and sitemap inaccessible in retrieval after READY; blog index served older cached December 5 content. Rendered image, canonical, dates, live links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified."
     },
     {
       "number": 60,
@@ -837,11 +888,24 @@
     {
       "number": 74,
       "title": "Can You Transfer Ownership of a Vehicle When the Registered Owner Has Died?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/transfer-vehicle-registered-owner-died-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/1972/14/eng%402022-12-31",
+        "https://serviceportal.ntsa.go.ke/",
+        "https://brs.go.ke/the-collateral-registry/"
+      ],
+      "productionCommit": "3ddae78d611b102fc04ead44daaa747d66a9bb82",
+      "date": "2026-12-07",
+      "hub": "vehicle-logbook",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "deployment": "dpl_8ucf3sC6vb37aK78qtebWRiVLZKF",
+      "notes": "Vercel production READY; Next.js compilation, lint/types phase and 119/119 static pages passed. Project domain verified. Public article URLs and sitemap inaccessible in retrieval after READY; blog index served older cached December 5 content. Rendered image, canonical, dates, live links and hub/sitemap membership not independently verified. Do not duplicate or count as fully verified."
     },
     {
       "number": 75,
