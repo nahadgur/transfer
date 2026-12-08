@@ -20,7 +20,7 @@ import {
 import { ArrowLeft, Calendar, Clock, Tag } from 'lucide-react'
 
 interface Props {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 // Draft spokes are not pre-rendered; live posts only.
@@ -30,7 +30,8 @@ export async function generateStaticParams() {
   }))
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const post = blogPosts.find((p) => p.slug === params.slug)
   
   if (!post || post.draft) {
@@ -83,7 +84,8 @@ function processContent(content: string, currentSlug: string): string {
   return processedContent
 }
 
-export default function BlogPostPage({ params }: Props) {
+export default async function BlogPostPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const post = blogPosts.find((p) => p.slug === params.slug)
 
   // Draft gate: drafts 404 until the publisher flips them live.

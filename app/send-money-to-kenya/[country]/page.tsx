@@ -5,13 +5,14 @@ import { ArrowLeft, ArrowRight, Star, Clock, Zap, CheckCircle2, AlertCircle, Glo
 import { corridors } from '@/lib/remittance-corridors'
 import FlagIcon from '@/components/FlagIcon'
 
-type Props = { params: { country: string } }
+type Props = { params: Promise<{ country: string }> }
 
 export async function generateStaticParams() {
   return corridors.map((c) => ({ country: c.slug }))
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const corridor = corridors.find((c) => c.slug === params.country)
   if (!corridor) return {}
 
@@ -47,7 +48,8 @@ function StarRating({ rating }: { rating: number }) {
   )
 }
 
-export default function CountryRemittancePage({ params }: Props) {
+export default async function CountryRemittancePage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const corridor = corridors.find((c) => c.slug === params.country)
   if (!corridor) notFound()
 

@@ -13,13 +13,14 @@ import {
 import { bankBridges } from '@/lib/bank-bridge-data'
 import BankIcon from '@/components/BankIcon'
 
-type Props = { params: { bank: string } }
+type Props = { params: Promise<{ bank: string }> }
 
 export async function generateStaticParams() {
   return bankBridges.map((b) => ({ bank: b.slug }))
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const bank = bankBridges.find((b) => b.slug === params.bank)
   if (!bank) return {}
 
@@ -45,7 +46,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-export default function BankBridgePage({ params }: Props) {
+export default async function BankBridgePage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const bank = bankBridges.find((b) => b.slug === params.bank)
   if (!bank) notFound()
 

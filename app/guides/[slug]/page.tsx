@@ -18,14 +18,15 @@ import {
 } from '@/lib/schema'
 
 interface Props {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }))
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const guide = GUIDES_BY_SLUG[params.slug]
   if (!guide) return { title: 'Guide Not Found' }
   return {
@@ -41,7 +42,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-export default function GuideHubPage({ params }: Props) {
+export default async function GuideHubPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const guide = GUIDES_BY_SLUG[params.slug]
   if (!guide) notFound()
 
