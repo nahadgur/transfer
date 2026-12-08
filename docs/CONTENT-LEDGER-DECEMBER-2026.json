@@ -313,11 +313,22 @@
     {
       "number": 28,
       "title": "What to Consider Before Sending Money to Build a House in Kenya",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/sending-money-to-build-house-kenya",
+      "sources": [
+        "https://www.nca.go.ke/project-registration",
+        "https://www.remitly.com/gb/en/providers-kenya"
+      ],
+      "productionCommit": "28e4f032d4f86471baa24f6bd22e7191ad8b8c2c",
+      "date": "2026-12-08",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:House_Construction_01.jpg",
+        "author": "Bukulu Steven",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6c/House_Construction_01.jpg"
+      },
+      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 29,
@@ -400,11 +411,22 @@
     {
       "number": 35,
       "title": "How to Compare an Introductory Transfer Offer With the Normal Rate",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/compare-introductory-transfer-offer-normal-rate",
+      "sources": [
+        "https://www.remitly.com/gb/en/kenya/mpesa-partner",
+        "https://www.remitly.com/gb/en/providers-kenya"
+      ],
+      "productionCommit": "28e4f032d4f86471baa24f6bd22e7191ad8b8c2c",
+      "date": "2026-12-08",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
+      },
+      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 36,
@@ -575,11 +597,22 @@
     {
       "number": 49,
       "title": "What Happens When You Send Money to a Closed Kenyan Bank Account?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/send-money-closed-kenyan-bank-account",
+      "sources": [
+        "https://docs.wise.com/guides/product/partner/amend-trace-recall",
+        "https://wise.com/help/articles/2932372/how-will-i-get-my-refund"
+      ],
+      "productionCommit": "28e4f032d4f86471baa24f6bd22e7191ad8b8c2c",
+      "date": "2026-12-08",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Equity_Center.jpg",
+        "author": "Equity Bank",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
+      },
+      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 50,
@@ -834,11 +867,23 @@
     {
       "number": 68,
       "title": "What Happens When a Customer Disputes a Payment They've Already Made?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/customer-disputes-payment-already-made-kenya",
+      "sources": [
+        "https://support.paystack.com/en/articles/2125698",
+        "https://support.paystack.com/en/articles/2125378",
+        "https://support.paystack.com/en/articles/2127554"
+      ],
+      "productionCommit": "28e4f032d4f86471baa24f6bd22e7191ad8b8c2c",
+      "date": "2026-12-08",
+      "hub": "paybill-till",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 69,
@@ -1079,11 +1124,23 @@
     {
       "number": 88,
       "title": "What Happens When Several Family Members Inherit the Same Piece of Land?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/multiple-family-members-inherit-land-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/1972/14/eng%402022-12-31",
+        "https://lands.go.ke/succession-applications",
+        "https://lands.go.ke/plot-transfer-succession"
+      ],
+      "productionCommit": "28e4f032d4f86471baa24f6bd22e7191ad8b8c2c",
+      "date": "2026-12-08",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
+      },
+      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 89,
