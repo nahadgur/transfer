@@ -75,7 +75,7 @@ export const GUIDES: GuideData[] = [
         heading: 'Limits, reversals and the things people get wrong',
         paragraphs: [
           'Safaricom sets daily transaction limits and a maximum wallet balance in line with CBK rules, and revises them periodically. If a large transfer fails, a limit is the usual reason before you suspect a fault. A reversal of a wrong send is possible through the Hakikisha prompt at the point of sending, or after the fact by reporting to Safaricom, but it is never guaranteed once the recipient has moved the money.',
-          'For the exact current send, withdrawal or Paybill fee on a specific amount, the fastest answer is the calculator. It mirrors the published bands so you can compare two routes before committing, and it is the right tool to settle a "which is cheaper" question rather than guessing from memory.',
+          'For a particular amount, use the calculator to check the fee for sending to a registered mobile wallet or withdrawing at an M-Pesa agent. For Paybill, check the biller’s instructions and the charge on the confirmation screen; the calculator does not quote Paybill fees.',
         ],
       },
     ],
@@ -91,7 +91,7 @@ export const GUIDES: GuideData[] = [
       'Are M-Pesa charges changing? What CBK has said',
       'Which M-Pesa transactions are free',
     ],
-    toolPillars: [{ href: '/mpesa-calculator', label: 'M-Pesa Fee Calculator' }],
+    toolPillars: [{ href: '/mpesa-calculator', label: 'Calculate your M-Pesa fee' }],
     adjacentHubSlugs: ['bank-transfers', 'paybill-till'],
     faqs: [
       {

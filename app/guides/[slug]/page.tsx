@@ -100,6 +100,14 @@ export default async function GuideHubPage({ params: paramsPromise }: Props) {
 
           <p className="mt-5 text-lg text-zinc-300 leading-relaxed">{guide.heroDirectAnswer}</p>
 
+          {guide.slug === 'mpesa-charges' && (
+            <p className="mt-4 text-sm text-zinc-300">
+              <Link href="/blog/mpesa-charges-complete-fee-guide" className="text-[#ccff00] underline underline-offset-4">
+                See the M-Pesa sending and withdrawal charges
+              </Link>{' '}for the full table by amount.
+            </p>
+          )}
+
           {/* Tool pillars */}
           <div className="mt-7 grid sm:grid-cols-2 gap-3">
             {guide.toolPillars.map((t) => (
