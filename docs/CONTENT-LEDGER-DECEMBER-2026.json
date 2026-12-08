@@ -328,7 +328,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6c/House_Construction_01.jpg"
       },
-      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
+      "notes": "Vercel production READY for ledger commit 84e6c6a710eec91feff254efd821c3316ebf3cad containing article commit 28e4f032d4f86471baa24f6bd22e7191ad8b8c2c; www.transfer.co.ke production alias confirmed. Build completed. Independent article and sitemap fetches failed before and after deployment; direct runtime DNS resolution also failed. Public blog index returned a stale cached copy. Rendered image, canonical, date and links not independently verified; do not duplicate or count as fully verified.",
+      "deployment": "dpl_5rZLGxjWsSMfHRsxRZXkNuZYBmnS"
     },
     {
       "number": 29,
@@ -426,7 +427,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg"
       },
-      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
+      "notes": "Vercel production READY for ledger commit 84e6c6a710eec91feff254efd821c3316ebf3cad containing article commit 28e4f032d4f86471baa24f6bd22e7191ad8b8c2c; www.transfer.co.ke production alias confirmed. Build completed. Independent article and sitemap fetches failed before and after deployment; direct runtime DNS resolution also failed. Public blog index returned a stale cached copy. Rendered image, canonical, date and links not independently verified; do not duplicate or count as fully verified.",
+      "deployment": "dpl_5rZLGxjWsSMfHRsxRZXkNuZYBmnS"
     },
     {
       "number": 36,
@@ -612,7 +614,8 @@
         "license": "CC BY-SA 2.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/40/Equity_Center.jpg"
       },
-      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
+      "notes": "Vercel production READY for ledger commit 84e6c6a710eec91feff254efd821c3316ebf3cad containing article commit 28e4f032d4f86471baa24f6bd22e7191ad8b8c2c; www.transfer.co.ke production alias confirmed. Build completed. Independent article and sitemap fetches failed before and after deployment; direct runtime DNS resolution also failed. Public blog index returned a stale cached copy. Rendered image, canonical, date and links not independently verified; do not duplicate or count as fully verified.",
+      "deployment": "dpl_5rZLGxjWsSMfHRsxRZXkNuZYBmnS"
     },
     {
       "number": 50,
@@ -883,7 +886,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
       },
-      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
+      "notes": "Vercel production READY for ledger commit 84e6c6a710eec91feff254efd821c3316ebf3cad containing article commit 28e4f032d4f86471baa24f6bd22e7191ad8b8c2c; www.transfer.co.ke production alias confirmed. Build completed. Independent article and sitemap fetches failed before and after deployment; direct runtime DNS resolution also failed. Public blog index returned a stale cached copy. Rendered image, canonical, date and links not independently verified; do not duplicate or count as fully verified.",
+      "deployment": "dpl_5rZLGxjWsSMfHRsxRZXkNuZYBmnS"
     },
     {
       "number": 69,
@@ -1140,7 +1144,8 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
       },
-      "notes": "Content committed to main; production deployment, independent live article, canonical, date, image, links, index and sitemap verification pending. Do not duplicate."
+      "notes": "Vercel production READY for ledger commit 84e6c6a710eec91feff254efd821c3316ebf3cad containing article commit 28e4f032d4f86471baa24f6bd22e7191ad8b8c2c; www.transfer.co.ke production alias confirmed. Build completed. Independent article and sitemap fetches failed before and after deployment; direct runtime DNS resolution also failed. Public blog index returned a stale cached copy. Rendered image, canonical, date and links not independently verified; do not duplicate or count as fully verified.",
+      "deployment": "dpl_5rZLGxjWsSMfHRsxRZXkNuZYBmnS"
     },
     {
       "number": 89,
