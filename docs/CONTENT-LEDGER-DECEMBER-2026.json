@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.",
   "entries": [
     {
       "number": 1,
@@ -291,7 +291,8 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
       },
       "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
-      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added.",
+      "action": "new_article"
     },
     {
       "number": 26,
@@ -333,7 +334,8 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
       },
       "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
-      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added.",
+      "action": "new_article"
     },
     {
       "number": 28,
@@ -704,7 +706,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
       },
       "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
-      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added.",
+      "action": "new_article"
     },
     {
       "number": 53,
@@ -1172,7 +1175,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
       },
       "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
-      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added.",
+      "action": "new_article"
     },
     {
       "number": 88,
@@ -1236,11 +1240,11 @@
       "number": 93,
       "title": "What Happens to Your Mobile Money Account When You Change Networks?",
       "state": "needs_review",
-      "canonical": "https://www.transfer.co.ke/blog/mobile-money-account-when-changing-networks-kenya",
+      "canonical": "https://www.transfer.co.ke/blog/what-happens-to-your-m-pesa-balance-when-you-port-your-number",
       "sources": [
         "https://www.ca.go.ke/sites/default/files/2023-06/Guidelines-for-the-Provision-of-Mobile-Number-Portability-Services-in-Kenya-2018.pdf"
       ],
-      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "productionCommit": "ab3613122cdb0de36bfed9f275a0107cc3b081fb",
       "date": "2026-12-09",
       "hub": "mpesa-how-tos",
       "photo": {
@@ -1249,8 +1253,11 @@
         "license": "CC BY-SA 4.0",
         "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
       },
-      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
-      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
+      "deployment": "dpl_4uys7H4Bpn6GKnz75QQgCbq2JkRU",
+      "notes": "Duplicate intent with existing live October article identified on public blog-index recheck. New #93 URL initially deployed in the five-row batch, then explicitly draft-gated (commit 8a27408216c03878d1e8d7f16bf3734041578bf5). Substantive researched replacement merged into the existing canonical (b4e5974beaa2dfc29ddd67a80fdc12921c22b198); preserved original title, slug and prior rendered publication date. Counts as existing article update, not new publication. No sixth new URL attempted today because initial five had already deployed. Final correction content commit ab3613122cdb0de36bfed9f275a0107cc3b081fb; live page and final deployment verification pending at ledger write. Do not repeat.",
+      "action": "updated_existing",
+      "initialNewCanonical": "https://www.transfer.co.ke/blog/mobile-money-account-when-changing-networks-kenya",
+      "initialNewCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d"
     },
     {
       "number": 94,
