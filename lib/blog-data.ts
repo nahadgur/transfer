@@ -593,6 +593,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "featuredImage": null,
     "hub": "mpesa-how-tos",
+    "publishedAt": "2026-10-22",
     "lastReviewedAt": "2026-12-09"
   },
   {
