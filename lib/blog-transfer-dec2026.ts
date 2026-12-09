@@ -93,7 +93,7 @@ export const blogTransferDec2026: BlogPost[] = [
     ],
     "featuredImage": null,
     "hub": "mpesa-how-tos",
-    "draft": false,
+    "draft": true,
     "publishedAt": "2026-12-09",
     "lastReviewedAt": "2026-12-09"
   },
