@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.",
   "entries": [
     {
       "number": 1,
@@ -274,11 +274,24 @@
     {
       "number": 25,
       "title": "What Happens When Your Family Needs Money in Kenya Over the Weekend?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/send-money-to-kenya-over-weekend",
+      "sources": [
+        "https://wise.com/help/articles/2977951/why-is-my-transfer-taking-longer-than-the-estimate?origin=related-article-2971425",
+        "https://wise.com/uk/help/articles/2932362/guide-to-kes-transfers",
+        "https://wise.com/help/articles/2977947/how-do-i-track-my-transfer?origin=related-article-2553293"
+      ],
+      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "date": "2026-12-09",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg",
+        "author": "Fiona Graham",
+        "license": "CC BY-SA 2.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg"
+      },
+      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
     },
     {
       "number": 26,
@@ -304,11 +317,23 @@
     {
       "number": 27,
       "title": "How to Send Money Home Without Losing Track of What You've Sent",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/keep-track-of-money-sent-home-to-kenya",
+      "sources": [
+        "https://www.remitly.com/blog/money-transfer/whats-new-in-the-remitly-app/",
+        "https://wise.com/help/articles/2977947/how-do-i-track-my-transfer?origin=related-article-2553293"
+      ],
+      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "date": "2026-12-09",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg"
+      },
+      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
     },
     {
       "number": 28,
@@ -663,11 +688,23 @@
     {
       "number": 52,
       "title": "What Happens When Someone Uses Your Identity to Receive Money?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/identity-used-to-receive-money-kenya",
+      "sources": [
+        "https://www.youtube.com/watch?v=BFw-cfnNyw8",
+        "https://www.odpc.go.ke/file-a-complaint/"
+      ],
+      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "date": "2026-12-09",
+      "hub": "mpesa-how-tos",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
+      },
+      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
     },
     {
       "number": 53,
@@ -1119,11 +1156,23 @@
     {
       "number": 87,
       "title": "Can You Transfer Property in Kenya Before Paying Off the Mortgage?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/transfer-property-before-paying-off-mortgage-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/2012/6/eng%402025-11-04",
+        "https://kenyalaw.org/akn/ke/act/ln/2017/278/eng%402024-04-25"
+      ],
+      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "date": "2026-12-09",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg"
+      },
+      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
     },
     {
       "number": 88,
@@ -1186,11 +1235,22 @@
     {
       "number": 93,
       "title": "What Happens to Your Mobile Money Account When You Change Networks?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/mobile-money-account-when-changing-networks-kenya",
+      "sources": [
+        "https://www.ca.go.ke/sites/default/files/2023-06/Guidelines-for-the-Provision-of-Mobile-Number-Portability-Services-in-Kenya-2018.pdf"
+      ],
+      "productionCommit": "386d51fa86bf540a2cb7399618c0a92d6e6b164d",
+      "date": "2026-12-09",
+      "hub": "mpesa-how-tos",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg"
+      },
+      "deployment": "dpl_5aRUPf1JGwyQJHdaMvGa4xuppVeH",
+      "notes": "Content commit deployed READY to production; www.transfer.co.ke alias confirmed; Next.js compile, lint/type phase and 129/129 static pages generated. Public article and sitemap fetches inaccessible and independent runtime DNS failed. Image, public canonical/date, links and hub/index listing not independently verified; do not duplicate or count as fully verified. M-Pesa recovery test observed: no generic domestic send/withdrawal tariff or calculator-targeted spoke added."
     },
     {
       "number": 94,
