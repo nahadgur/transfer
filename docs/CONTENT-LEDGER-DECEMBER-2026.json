@@ -634,7 +634,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg",
         "alt": "A mobile phone on a desk, used to illustrate checking a payment tracker"
       },
-      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
+      "notes": "Content commit and ledger commit both READY on Vercel; production alias www.transfer.co.ke confirmed on ledger commit c4caf8e333f874a3b0ac09ff77b8207dd8b60289. Build compiled, lint/type phase and static generation 133/133 passed. Independent article and sitemap requests failed; public blog index showed previous 9 December batch only; direct connection DNS lookup failed in this environment. Canonical/date/links/image rendering and index inclusion unverified; keep needs_review and do not repeat.",
+      "deployment": "dpl_551rhjPiaEm2Yg5zHgdSEWJGw1p7"
     },
     {
       "number": 49,
@@ -892,7 +893,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg",
         "alt": "Kenyan shilling banknotes illustrating currency conversion"
       },
-      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
+      "notes": "Content commit and ledger commit both READY on Vercel; production alias www.transfer.co.ke confirmed on ledger commit c4caf8e333f874a3b0ac09ff77b8207dd8b60289. Build compiled, lint/type phase and static generation 133/133 passed. Independent article and sitemap requests failed; public blog index showed previous 9 December batch only; direct connection DNS lookup failed in this environment. Canonical/date/links/image rendering and index inclusion unverified; keep needs_review and do not repeat.",
+      "deployment": "dpl_551rhjPiaEm2Yg5zHgdSEWJGw1p7"
     },
     {
       "number": 65,
@@ -983,7 +985,8 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg",
         "alt": "People working at a desk in a Kenyan office, illustrating supplier payment checks"
       },
-      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
+      "notes": "Content commit and ledger commit both READY on Vercel; production alias www.transfer.co.ke confirmed on ledger commit c4caf8e333f874a3b0ac09ff77b8207dd8b60289. Build compiled, lint/type phase and static generation 133/133 passed. Independent article and sitemap requests failed; public blog index showed previous 9 December batch only; direct connection DNS lookup failed in this environment. Canonical/date/links/image rendering and index inclusion unverified; keep needs_review and do not repeat.",
+      "deployment": "dpl_551rhjPiaEm2Yg5zHgdSEWJGw1p7"
     },
     {
       "number": 71,
@@ -1023,7 +1026,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg",
         "alt": "Cars parked at Kenyatta University in Nairobi"
       },
-      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
+      "notes": "Content commit and ledger commit both READY on Vercel; production alias www.transfer.co.ke confirmed on ledger commit c4caf8e333f874a3b0ac09ff77b8207dd8b60289. Build compiled, lint/type phase and static generation 133/133 passed. Independent article and sitemap requests failed; public blog index showed previous 9 December batch only; direct connection DNS lookup failed in this environment. Canonical/date/links/image rendering and index inclusion unverified; keep needs_review and do not repeat.",
+      "deployment": "dpl_551rhjPiaEm2Yg5zHgdSEWJGw1p7"
     },
     {
       "number": 74,
@@ -1219,7 +1223,8 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg",
         "alt": "Agricultural land in Kenya, illustrative rather than a plot offered for sale"
       },
-      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
+      "notes": "Content commit and ledger commit both READY on Vercel; production alias www.transfer.co.ke confirmed on ledger commit c4caf8e333f874a3b0ac09ff77b8207dd8b60289. Build compiled, lint/type phase and static generation 133/133 passed. Independent article and sitemap requests failed; public blog index showed previous 9 December batch only; direct connection DNS lookup failed in this environment. Canonical/date/links/image rendering and index inclusion unverified; keep needs_review and do not repeat.",
+      "deployment": "dpl_551rhjPiaEm2Yg5zHgdSEWJGw1p7"
     },
     {
       "number": 87,
