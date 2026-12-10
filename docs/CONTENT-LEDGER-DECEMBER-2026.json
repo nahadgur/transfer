@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.",
   "entries": [
     {
       "number": 1,
@@ -617,11 +617,24 @@
     {
       "number": 48,
       "title": "My International Money Transfer Has Been Delayed for Three Days",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/international-money-transfer-delayed-three-days",
+      "sources": [
+        "https://wise.com/help/articles/2977951/why-is-my-transfer-taking-longer-than-the-estimate?origin=related-article-2971425",
+        "https://wise.com/help/articles/2977950/why-does-it-say-my-transfers-complete-when-the-money-hasnt-arrived-yet/rcczgchrsf",
+        "https://www.swift.com/payments/what-unique-end-end-transaction-reference-uetr"
+      ],
+      "productionCommit": "ccfc22010bba1a3efd247d72910b5d7a26abf84a",
+      "date": "2026-12-10",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg",
+        "alt": "A mobile phone on a desk, used to illustrate checking a payment tracker"
+      },
+      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 49,
@@ -862,11 +875,24 @@
     {
       "number": 64,
       "title": "What Happens When an Overseas Customer Pays Your Invoice in the Wrong Currency?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/overseas-customer-pays-invoice-wrong-currency",
+      "sources": [
+        "https://ke.kcbgroup.com/products/sme-solutions-business-current-account",
+        "https://wise.com/help/articles/6cpy4MuXnH0WsgU9Tate2Y/how-to-use-eur-details-to-receive-other-currencies-via-swift",
+        "https://wise.com/help/articles/2977950/why-does-it-say-my-transfers-complete-when-the-money-hasnt-arrived-yet/rcczgchrsf"
+      ],
+      "productionCommit": "ccfc22010bba1a3efd247d72910b5d7a26abf84a",
+      "date": "2026-12-10",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg",
+        "alt": "Kenyan shilling banknotes illustrating currency conversion"
+      },
+      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 65,
@@ -941,11 +967,23 @@
     {
       "number": 70,
       "title": "What I'd Check Before Paying a New Overseas Supplier",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/check-before-paying-new-overseas-supplier",
+      "sources": [
+        "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise",
+        "https://www.swift.com/payments/what-unique-end-end-transaction-reference-uetr"
+      ],
+      "productionCommit": "ccfc22010bba1a3efd247d72910b5d7a26abf84a",
+      "date": "2026-12-10",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg",
+        "alt": "People working at a desk in a Kenyan office, illustrating supplier payment checks"
+      },
+      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 71,
@@ -968,11 +1006,24 @@
     {
       "number": 73,
       "title": "What Happens if the Person Who Sold You a Car Refuses to Transfer Ownership?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/car-seller-refuses-to-transfer-ownership-kenya",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1953/39/eng%402022-12-31/source.pdf#page=15",
+        "https://ntsa.go.ke/storage/downloads/1792069150_charter-english-2026-updated.pdf#page=1",
+        "https://www.ntsa.go.ke/"
+      ],
+      "productionCommit": "ccfc22010bba1a3efd247d72910b5d7a26abf84a",
+      "date": "2026-12-10",
+      "hub": "vehicle-logbook",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg",
+        "alt": "Cars parked at Kenyatta University in Nairobi"
+      },
+      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 74,
@@ -1150,11 +1201,25 @@
     {
       "number": 86,
       "title": "What I'd Check Before Buying Land in Kenya While Living Abroad",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/buying-land-in-kenya-while-living-abroad",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/2010/constitution",
+        "https://lands.go.ke/issuance-search-certificate",
+        "https://lands.go.ke/registration-power-attorney",
+        "https://eprocedures.investkenya.go.ke/procedure/117?embed=false&includeSearch=false&l=en"
+      ],
+      "productionCommit": "ccfc22010bba1a3efd247d72910b5d7a26abf84a",
+      "date": "2026-12-10",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "license": "CC BY-SA 4.0",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg",
+        "alt": "Agricultural land in Kenya, illustrative rather than a plot offered for sale"
+      },
+      "notes": "Content committed to main; deployment and independent live article, image, blog index and sitemap verification pending. Do not duplicate."
     },
     {
       "number": 87,
