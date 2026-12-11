@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.",
   "entries": [
     {
       "number": 1,
@@ -198,11 +198,24 @@
     {
       "number": 18,
       "title": "Should You Send Money to Kenya Every Month or Every Three Months?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/send-money-to-kenya-monthly-or-quarterly",
+      "sources": [
+        "https://wise.com/help/articles/2522717/fees-for-sending-money",
+        "https://www.remitly.com/gb/en/money-transfer/send-money-to-kenya",
+        "https://centralbank.go.ke/exchange-rates/"
+      ],
+      "productionCommit": "8094fe7407aaf3bb61a897c59369385e33f0713b",
+      "date": "2026-12-11",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg",
+        "alt": "Kenyan shilling banknotes illustrating family remittance budgeting",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
     },
     {
       "number": 19,
@@ -726,11 +739,24 @@
     {
       "number": 53,
       "title": "My Bank Has Frozen an Incoming International Transfer. What Should I Do?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/bank-frozen-incoming-international-transfer-kenya",
+      "sources": [
+        "https://www.centralbank.go.ke/wp-content/uploads/2023/12/Customer-Complaints-Handling-Mechanism.pdf",
+        "https://new.kenyalaw.org/akn/ke/act/2009/9/eng%402022-12-31/source#page=53",
+        "https://www.swift.com/payments/what-unique-end-end-transaction-reference-uetr"
+      ],
+      "productionCommit": "8094fe7407aaf3bb61a897c59369385e33f0713b",
+      "date": "2026-12-11",
+      "hub": "bank-transfers",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg",
+        "alt": "Mobile phone on a desk illustrating checking an account status",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
     },
     {
       "number": 54,
@@ -960,11 +986,25 @@
     {
       "number": 69,
       "title": "How to Compare Settlement Times When Choosing a Payment Provider for Your Kenyan Business",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/compare-payment-provider-settlement-times-kenya",
+      "sources": [
+        "https://paystack.com/ke/pricing",
+        "https://paystack.com/ke/terms?q=%2Fterms",
+        "https://support.paystack.com/en/articles/2125314",
+        "https://support.paystack.com/en/articles/2131074"
+      ],
+      "productionCommit": "8094fe7407aaf3bb61a897c59369385e33f0713b",
+      "date": "2026-12-11",
+      "hub": "paybill-till",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya_Office_Work.jpg",
+        "author": "Moritz Poll",
+        "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg",
+        "alt": "Nairobi bicycle shop employee working on accounts",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
     },
     {
       "number": 70,
@@ -1106,11 +1146,24 @@
     {
       "number": 78,
       "title": "I've Sold My Car but the Buyer Hasn't Transferred Ownership",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/sold-car-buyer-has-not-transferred-ownership-kenya",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1953/39/eng%402022-12-31/source.pdf#page=15",
+        "https://kenyalaw.org/akn/ke/judgment/kehc/2026/18436/eng%402026-11-12",
+        "https://www.ntsa.go.ke/"
+      ],
+      "productionCommit": "8094fe7407aaf3bb61a897c59369385e33f0713b",
+      "date": "2026-12-11",
+      "hub": "vehicle-logbook",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg",
+        "alt": "Cars parked at Kenyatta University in Nairobi",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
     },
     {
       "number": 79,
@@ -1164,11 +1217,26 @@
     {
       "number": 83,
       "title": "My Parents Want to Transfer Their Land Into My Name. What Should We Check?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
-      "productionCommit": null,
-      "date": null
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/parents-transfer-land-into-my-name-kenya",
+      "sources": [
+        "https://lands.go.ke/land-transfers",
+        "https://kenyalaw.org/akn/ke/act/2012/3/~part_I__sec_2",
+        "https://kenyalaw.org/akn/ke/act/1967/34/eng%402022-12-31",
+        "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/capital-gains-tax",
+        "https://www.lands.go.ke/stamp-duty-assessment-exemption"
+      ],
+      "productionCommit": "8094fe7407aaf3bb61a897c59369385e33f0713b",
+      "date": "2026-12-11",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg",
+        "alt": "Agricultural land in Kenya, not a specific property being transferred",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
     },
     {
       "number": 84,
