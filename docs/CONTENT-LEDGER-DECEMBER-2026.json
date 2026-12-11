@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.",
   "entries": [
     {
       "number": 1,
@@ -215,7 +215,8 @@
         "alt": "Kenyan shilling banknotes illustrating family remittance budgeting",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
+      "notes": "Content commit confirmed READY by Vercel production API; build completed. Independent public article retrieval failed twice, sitemap inaccessible, blog index still showed December 10 batch; direct DNS failed in runtime. Rendered date, canonical, image, links and sitemap not independently verified. Keep needs_review and do not repeat.",
+      "deployment": "dpl_8kEk8tYupVVCXkvGT4MHYkFFWh65"
     },
     {
       "number": 19,
@@ -756,7 +757,8 @@
         "alt": "Mobile phone on a desk illustrating checking an account status",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
+      "notes": "Content commit confirmed READY by Vercel production API; build completed. Independent public article retrieval failed twice, sitemap inaccessible, blog index still showed December 10 batch; direct DNS failed in runtime. Rendered date, canonical, image, links and sitemap not independently verified. Keep needs_review and do not repeat.",
+      "deployment": "dpl_8kEk8tYupVVCXkvGT4MHYkFFWh65"
     },
     {
       "number": 54,
@@ -1004,7 +1006,8 @@
         "alt": "Nairobi bicycle shop employee working on accounts",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
+      "notes": "Content commit confirmed READY by Vercel production API; build completed. Independent public article retrieval failed twice, sitemap inaccessible, blog index still showed December 10 batch; direct DNS failed in runtime. Rendered date, canonical, image, links and sitemap not independently verified. Keep needs_review and do not repeat.",
+      "deployment": "dpl_8kEk8tYupVVCXkvGT4MHYkFFWh65"
     },
     {
       "number": 70,
@@ -1163,7 +1166,8 @@
         "alt": "Cars parked at Kenyatta University in Nairobi",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
+      "notes": "Content commit confirmed READY by Vercel production API; build completed. Independent public article retrieval failed twice, sitemap inaccessible, blog index still showed December 10 batch; direct DNS failed in runtime. Rendered date, canonical, image, links and sitemap not independently verified. Keep needs_review and do not repeat.",
+      "deployment": "dpl_8kEk8tYupVVCXkvGT4MHYkFFWh65"
     },
     {
       "number": 79,
@@ -1236,7 +1240,8 @@
         "alt": "Agricultural land in Kenya, not a specific property being transferred",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Content committed to main; source links, exact titles, registry, hub/tool and related links validated in source. Production build and independent live checks pending. Do not repeat."
+      "notes": "Content commit confirmed READY by Vercel production API; build completed. Independent public article retrieval failed twice, sitemap inaccessible, blog index still showed December 10 batch; direct DNS failed in runtime. Rendered date, canonical, image, links and sitemap not independently verified. Keep needs_review and do not repeat.",
+      "deployment": "dpl_8kEk8tYupVVCXkvGT4MHYkFFWh65"
     },
     {
       "number": 84,
