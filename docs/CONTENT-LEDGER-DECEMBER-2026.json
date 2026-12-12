@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.\n12 December: exact titles #39, #55, #76, #89, #92 selected; distinct intents, no generic M-Pesa fee or calculator targeting. Source-level gate passed. Production and public verification pending.",
   "entries": [
     {
       "number": 1,
@@ -501,11 +501,23 @@
     {
       "number": 39,
       "title": "How Much Could You Lose Converting Dollars to Shillings and Back Again?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/cost-of-converting-dollars-to-shillings-and-back",
+      "sources": [
+        "https://centralbank.go.ke/exchange-rates/",
+        "https://ke.kcbgroup.com/foreign-exchange-market-rates"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-12",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Kenyan_currency_notes.jpg",
+        "author": "Lewis Mutugi",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg",
+        "license": "CC BY-SA 4.0",
+        "alt": "Kenyan shilling banknotes illustrating currency conversion"
+      },
+      "notes": "Source and intent checked; production build and public verification pending."
     },
     {
       "number": 40,
@@ -785,11 +797,23 @@
     {
       "number": 55,
       "title": "How to Complain When a Money Transfer Company Has Lost Your Money",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/complain-money-transfer-company-lost-money",
+      "sources": [
+        "https://www.centralbank.go.ke/images/docs/legislation/The%20Money%20Remittance%20Regulations%202013.pdf#page=17",
+        "https://kenyalaw.org/akn/ke/act/ln/2014/109/eng%402022-12-31"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-12",
+      "hub": "remittance",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:The_phone_lying_on_the_desk.jpg",
+        "author": "Ibrohim Toxirov",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_phone_lying_on_the_desk.jpg",
+        "alt": "A mobile phone on a desk illustrating a transfer complaint",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Source and intent checked; production build and public verification pending."
     },
     {
       "number": 56,
@@ -1119,11 +1143,23 @@
     {
       "number": 76,
       "title": "Can You Sell a Car in Kenya Before Transferring It Into Your Own Name?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/sell-car-before-transferring-into-own-name-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/1953/39/eng%402024-04-26",
+        "https://app.ntsa.go.ke/eLogbooksensitization/"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-12",
+      "hub": "vehicle-logbook",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cars_parked_at_Kenyatta_University,_Nairobi,_Kenya.jpg",
+        "author": "Endesia94",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cars_parked_at_Kenyatta_University%2C_Nairobi%2C_Kenya.jpg",
+        "alt": "Cars parked at Kenyatta University in Nairobi, not vehicles offered for sale",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Source and intent checked; production build and public verification pending."
     },
     {
       "number": 77,
@@ -1346,11 +1382,23 @@
     {
       "number": 89,
       "title": "My Land Seller Has Received the Money but Hasn't Transferred Ownership",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/land-seller-paid-but-has-not-transferred-ownership-kenya",
+      "sources": [
+        "https://kenyalaw.org/akn/ke/act/2012/6/eng%402025-11-04",
+        "https://lands.go.ke/land-transfers"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-12",
+      "hub": "property-land",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Kenya.jpg",
+        "author": "Queen Asali",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg",
+        "alt": "Agricultural land in rural Kenya, not a property in dispute",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Source and intent checked; production build and public verification pending."
     },
     {
       "number": 90,
@@ -1373,11 +1421,23 @@
     {
       "number": 92,
       "title": "Who Is Responsible for Outstanding Electricity Bills When You Buy a Property?",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/outstanding-electricity-bills-when-buying-property-kenya",
+      "sources": [
+        "https://kplc.co.ke/storage/01J1EJP4M14CEQFECJ316FFVWC.pdf",
+        "https://epra.go.ke/index.php/report-complaint"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-12",
+      "hub": "kplc-tokens",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Electric_Meter.jpg",
+        "author": "Angelsharum",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Electric_Meter.jpg",
+        "license": "CC BY-SA 3.0",
+        "alt": "An illustrative electricity meter, not a Kenya Power customer meter"
+      },
+      "notes": "Source and intent checked; production build and public verification pending."
     },
     {
       "number": 93,
