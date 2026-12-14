@@ -3,7 +3,7 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.\n12 December: exact titles #39, #55, #76, #89, #92 selected; distinct intents, no generic M-Pesa fee or calculator targeting. Source-level gate passed. Production and public verification pending.\n13 December: five distinct numbered titles #23, #37, #43, #60, #90; no generic domestic M-Pesa tariff or fee calculator targeting. All costs in worked examples are hypothetical. Prior day production READY, partial public checks only.\n13 December verification: December 12 five titles listed on public blog index, three individual pages retrieved; today's production READY, 148/148 static pages generated. Today's five individual pages, sitemap, canonical and rendered image checks outstanding. No protected deployment access links created.\n14 December: #21, #36, #61, #66, #80 selected; no generic domestic M-Pesa fee targeting. Source-level checks passed. Prior day #23 and #37 individual public pages retrieved; #43, #60 and #90 and sitemap remain inaccessible. Production and full verification pending.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.\n12 December: exact titles #39, #55, #76, #89, #92 selected; distinct intents, no generic M-Pesa fee or calculator targeting. Source-level gate passed. Production and public verification pending.\n13 December: five distinct numbered titles #23, #37, #43, #60, #90; no generic domestic M-Pesa tariff or fee calculator targeting. All costs in worked examples are hypothetical. Prior day production READY, partial public checks only.\n13 December verification: December 12 five titles listed on public blog index, three individual pages retrieved; today's production READY, 148/148 static pages generated. Today's five individual pages, sitemap, canonical and rendered image checks outstanding. No protected deployment access links created.\n14 December: #21, #36, #61, #66, #80 selected; no generic domestic M-Pesa fee targeting. Source-level checks passed. Prior day #23 and #37 individual public pages retrieved; #43, #60 and #90 and sitemap remain inaccessible. Production and full verification pending.\n14 December verification: content deployment READY; production alias matches deployment; 153/153 static pages generated. Public routes and sitemap inaccessible; public blog index shows yesterday's full batch. No access link created. Private Dot room messaging unavailable.",
   "entries": [
     {
       "number": 1,
@@ -246,7 +246,7 @@
         "https://centralbank.go.ke/exchange-rates/",
         "https://wise.com/help/articles/2932395/whats-the-mid-market-exchange-rate"
       ],
-      "productionCommit": null,
+      "productionCommit": "a05c4acd23066575a3b1c8545b0e3f2a655b94ac",
       "date": "2026-12-14",
       "hub": "remittance",
       "photo": {
@@ -256,7 +256,8 @@
         "alt": "Kenyan currency notes in an archival photograph, illustrating exchange costs",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source-level checks passed; production commit and independent live verification pending. Do not repeat."
+      "notes": "Content committed to main; Vercel READY with production alias confirmed; Next.js compiled, lint/type phase passed, static generation 153/153. Public URL and sitemap retrieval failed both before and after READY; blog index still shows 13 December batch; direct connection DNS failed. Rendered image, public canonical/date, links, hub listing and sitemap entries not independently verified. Keep needs_review; do not republish.",
+      "deployment": "dpl_BRmJBEixkL2b5NVzmUcTDzz3J7JP"
     },
     {
       "number": 22,
@@ -288,7 +289,7 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg",
         "alt": "Office desk and paperwork illustrating financial planning"
       },
-      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review.",
+      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review. Recheck 14 December: all five now listed on public blog index; #23 and #37 individually retrieved with date, image reference and content. Remaining individual retrieval and full public checks outstanding.",
       "deployment": "dpl_8MmeszwC5Mtu6LYakKodco6BzibM"
     },
     {
@@ -509,7 +510,7 @@
         "https://centralbank.go.ke/exchange-rates/",
         "https://wise.com/help/articles/2932395/whats-the-mid-market-exchange-rate"
       ],
-      "productionCommit": null,
+      "productionCommit": "a05c4acd23066575a3b1c8545b0e3f2a655b94ac",
       "date": "2026-12-14",
       "hub": "remittance",
       "photo": {
@@ -519,7 +520,8 @@
         "alt": "Kenyan currency notes in an archival photograph, illustrating exchange costs",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source-level checks passed; production commit and independent live verification pending. Do not repeat."
+      "notes": "Content committed to main; Vercel READY with production alias confirmed; Next.js compiled, lint/type phase passed, static generation 153/153. Public URL and sitemap retrieval failed both before and after READY; blog index still shows 13 December batch; direct connection DNS failed. Rendered image, public canonical/date, links, hub listing and sitemap entries not independently verified. Keep needs_review; do not republish.",
+      "deployment": "dpl_BRmJBEixkL2b5NVzmUcTDzz3J7JP"
     },
     {
       "number": 37,
@@ -540,7 +542,7 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kenyan_currency_notes.jpg",
         "alt": "Kenyan shilling notes illustrating the value of an exchange-rate difference"
       },
-      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review.",
+      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review. Recheck 14 December: all five now listed on public blog index; #23 and #37 individually retrieved with date, image reference and content. Remaining individual retrieval and full public checks outstanding.",
       "deployment": "dpl_8MmeszwC5Mtu6LYakKodco6BzibM"
     },
     {
@@ -644,7 +646,7 @@
         "alt": "Mobile phone on a desk illustrating a missing wallet credit",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review.",
+      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review. Recheck 14 December: all five now listed on public blog index; #23 and #37 individually retrieved with date, image reference and content. Remaining individual retrieval and full public checks outstanding.",
       "deployment": "dpl_8MmeszwC5Mtu6LYakKodco6BzibM"
     },
     {
@@ -978,7 +980,7 @@
         "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kenya_Office_Work.jpg/960px-Kenya_Office_Work.jpg",
         "alt": "Office workers at desks in Kenya illustrating payroll administration"
       },
-      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review.",
+      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review. Recheck 14 December: all five now listed on public blog index; #23 and #37 individually retrieved with date, image reference and content. Remaining individual retrieval and full public checks outstanding.",
       "deployment": "dpl_8MmeszwC5Mtu6LYakKodco6BzibM"
     },
     {
@@ -990,7 +992,7 @@
         "https://wise.com/help/articles/3KEJruODkhi59TZbSxO2xn/what-are-swift-correspondent-fees-when-sending-and-receiving-money",
         "https://centralbank.go.ke/exchange-rates/"
       ],
-      "productionCommit": null,
+      "productionCommit": "a05c4acd23066575a3b1c8545b0e3f2a655b94ac",
       "date": "2026-12-14",
       "hub": "bank-transfers",
       "photo": {
@@ -1000,7 +1002,8 @@
         "alt": "A Nairobi business employee working on accounting records",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source-level checks passed; production commit and independent live verification pending. Do not repeat."
+      "notes": "Content committed to main; Vercel READY with production alias confirmed; Next.js compiled, lint/type phase passed, static generation 153/153. Public URL and sitemap retrieval failed both before and after READY; blog index still shows 13 December batch; direct connection DNS failed. Rendered image, public canonical/date, links, hub listing and sitemap entries not independently verified. Keep needs_review; do not republish.",
+      "deployment": "dpl_BRmJBEixkL2b5NVzmUcTDzz3J7JP"
     },
     {
       "number": 62,
@@ -1074,7 +1077,7 @@
         "https://www.kra.go.ke/helping-tax-payers/faqs/the-vat-auto-populated-return",
         "https://centralbank.go.ke/exchange-rates/"
       ],
-      "productionCommit": null,
+      "productionCommit": "a05c4acd23066575a3b1c8545b0e3f2a655b94ac",
       "date": "2026-12-14",
       "hub": "bank-transfers",
       "photo": {
@@ -1084,7 +1087,8 @@
         "alt": "A Nairobi business employee working on accounting records",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source-level checks passed; production commit and independent live verification pending. Do not repeat."
+      "notes": "Content committed to main; Vercel READY with production alias confirmed; Next.js compiled, lint/type phase passed, static generation 153/153. Public URL and sitemap retrieval failed both before and after READY; blog index still shows 13 December batch; direct connection DNS failed. Rendered image, public canonical/date, links, hub listing and sitemap entries not independently verified. Keep needs_review; do not republish.",
+      "deployment": "dpl_BRmJBEixkL2b5NVzmUcTDzz3J7JP"
     },
     {
       "number": 67,
@@ -1332,7 +1336,7 @@
         "https://serviceportal.ntsa.go.ke/",
         "https://kenyalaw.org/akn/ke/act/1953/39/eng%402024-04-26"
       ],
-      "productionCommit": null,
+      "productionCommit": "a05c4acd23066575a3b1c8545b0e3f2a655b94ac",
       "date": "2026-12-14",
       "hub": "vehicle-logbook",
       "photo": {
@@ -1342,7 +1346,8 @@
         "alt": "Cars parked at Kenyatta University in Nairobi, illustrating vehicle registration",
         "license": "CC BY-SA 4.0"
       },
-      "notes": "Source-level checks passed; production commit and independent live verification pending. Do not repeat."
+      "notes": "Content committed to main; Vercel READY with production alias confirmed; Next.js compiled, lint/type phase passed, static generation 153/153. Public URL and sitemap retrieval failed both before and after READY; blog index still shows 13 December batch; direct connection DNS failed. Rendered image, public canonical/date, links, hub listing and sitemap entries not independently verified. Keep needs_review; do not republish.",
+      "deployment": "dpl_BRmJBEixkL2b5NVzmUcTDzz3J7JP"
     },
     {
       "number": 81,
@@ -1542,7 +1547,7 @@
         "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Agriculture_in_Kenya.jpg",
         "alt": "Rural agricultural land in Kenya, not a property advertised for sale"
       },
-      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review.",
+      "notes": "Source and metadata checks passed. Await production READY and independent public article, image, canonical, blog index, hub and sitemap checks. Do not repeat. Vercel production READY with verified www.transfer.co.ke alias, Next.js compilation, lint/type phase and static generation 148/148 passed. Public retrieval unsuccessful after READY; blog index shows December 12 entries but not today's batch. Direct HTTP attempt failed DNS resolution in this environment. Keep needs_review. Recheck 14 December: all five now listed on public blog index; #23 and #37 individually retrieved with date, image reference and content. Remaining individual retrieval and full public checks outstanding.",
       "deployment": "dpl_8MmeszwC5Mtu6LYakKodco6BzibM"
     },
     {
