@@ -3,16 +3,22 @@
   "sourceLibraryRef": "libfile_fde3_f-67f78cbd9bc081919c420010f168c89e_82c2b8b6630481918c1265af2d9ccc20",
   "dailyMaximum": 5,
   "timezone": "Europe/London",
-  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.\n12 December: exact titles #39, #55, #76, #89, #92 selected; distinct intents, no generic M-Pesa fee or calculator targeting. Source-level gate passed. Production and public verification pending.\n13 December: five distinct numbered titles #23, #37, #43, #60, #90; no generic domestic M-Pesa tariff or fee calculator targeting. All costs in worked examples are hypothetical. Prior day production READY, partial public checks only.\n13 December verification: December 12 five titles listed on public blog index, three individual pages retrieved; today's production READY, 148/148 static pages generated. Today's five individual pages, sitemap, canonical and rendered image checks outstanding. No protected deployment access links created.\n14 December: #21, #36, #61, #66, #80 selected; no generic domestic M-Pesa fee targeting. Source-level checks passed. Prior day #23 and #37 individual public pages retrieved; #43, #60 and #90 and sitemap remain inaccessible. Production and full verification pending.\n14 December verification: content deployment READY; production alias matches deployment; 153/153 static pages generated. Public routes and sitemap inaccessible; public blog index shows yesterday's full batch. No access link created. Private Dot room messaging unavailable.\n15 December: #22, #44, #67, #79, #82 selected; distinct savings-currency, wrong Paybill, invoice net receipt, private-car payment sequencing and plot acquisition budgeting intents. Recovery restrictions respected; no generic M-Pesa tariff targeting. Public sitemap retrieval failed; production verification pending.\n15 December verification: production READY and alias assigned; 158/158 static pages. All five previous-day titles now listed in public blog index; three individually retrieved. Today's five URLs and sitemap still inaccessible, hence needs_review. No access links created. Private Dot room direct messaging not available.\n16 December: #30, #46, #56, #63, #72 selected: UAE salary quote worksheet, merchant release controls, business bank cost audit, China supplier currency budgeting and cooperative delayed registration. No generic domestic M-Pesa fee targeting. Source-level checks passed. Prior-day #22 and #79 public articles retrieved; other routes and sitemap inaccessible. UAE corridor figures are illustrative and not repeated. No tool or lead form changes.\n16 December verification: content deployment READY; www.transfer.co.ke alias assigned; 163/163 static pages generated. All five 15 December titles listed on public blog index, two public individual articles retrieved. Today's five public URLs and sitemap retrieval failed after READY; keep needs_review. Private Dot room messaging unavailable.\n17 December: #7 recipient wallet capacity troubleshooting, #9 rent allocation and funding route, #14 retail Till versus local debit card, #29 first-transfer funding/verification and #62 freelance contract/payment onboarding. Distinct tasks; no generic M-Pesa tariff or amount-based fee page. Prior-day public routes and sitemap retrieval incomplete. Source and internal-link checks passed; production verification pending.\n17 December verification: production READY, verified alias, 168/168 static pages, all five 16 December titles on public index. Today's five individual routes and sitemap retrieval failed, so entries remain needs_review. Historical protocol file absent. No separate Dot room messaging action available.\n18 December: #12 high-value wallet safety preflight, #16 retrospective £500 monthly GBP audit, #19 US fixed-net-payout switching savings, #20 household shortfall reconciliation, #38 fee break-even. No generic domestic M-Pesa fee content or calculator change. All monetary examples are hypothetical; provider pages did not yield comparable executable account-specific standard quotes. Legacy #41 reversal, #71 private car purchase, #85 parental gift, #91 account change and #34 rate guarantee overlap existing content; left queued for consolidation review. #96–98 remain on evidence hold. Public sitemap retrieval failed. Production verification pending.\n18 December verification: production READY, verified production alias, 173/173 static pages. Public blog index now lists all five 17 December titles and four individual 17 December articles were retrieved (including #7); #62 individual retrieval unsuccessful. Today's five public URLs and sitemap remain inaccessible, including a direct DNS attempt. Keep needs_review. Reused licensed photos with specific alt text and attribution. Protocol file still missing. No private Dot messaging action available.",
+  "notes": "Only numbered attachment titles are eligible. The October queue is historical. At 3 December 2026 the current main tree does not contain the October protocol or CSV; apply the supplied current publishing rules and existing handoff instructions. Entries 96–98 are held until original research supports their claims. Do not repeat pending or published URLs.\n9 December: honour 8 December M-Pesa recovery test until 19 December readout; defer generic domestic send/withdrawal fee and amount-based calculator targeting. Keep existing charges guide and calculator untouched.\n9 December correction: #93 covered by existing canonical; draft-gate new URL and update existing article instead. Four net new URLs plus one existing update; no sixth URL published today. Include all legacy blog-data.ts posts in title/intent checks before selecting future batches.\n10 December: five distinct new approved titles #48, #64, #70, #73, #86; M-Pesa recovery restrictions respected. Previous final correction production deployment confirmed READY; #25 article and #50 article retrieved publicly, other verification incomplete.\n11 December: five distinct numbered articles #18, #53, #69, #78, #83; no generic M-Pesa charges or calculator changes. Source-level checks passed; production verification pending.\n11 December verification: content deployment READY; public blog index now lists all five December 10 entries; #48 public article retrieved with date and linked image, but today's five routes and sitemap remain inaccessible. Keep needs_review.\n12 December: exact titles #39, #55, #76, #89, #92 selected; distinct intents, no generic M-Pesa fee or calculator targeting. Source-level gate passed. Production and public verification pending.\n13 December: five distinct numbered titles #23, #37, #43, #60, #90; no generic domestic M-Pesa tariff or fee calculator targeting. All costs in worked examples are hypothetical. Prior day production READY, partial public checks only.\n13 December verification: December 12 five titles listed on public blog index, three individual pages retrieved; today's production READY, 148/148 static pages generated. Today's five individual pages, sitemap, canonical and rendered image checks outstanding. No protected deployment access links created.\n14 December: #21, #36, #61, #66, #80 selected; no generic domestic M-Pesa fee targeting. Source-level checks passed. Prior day #23 and #37 individual public pages retrieved; #43, #60 and #90 and sitemap remain inaccessible. Production and full verification pending.\n14 December verification: content deployment READY; production alias matches deployment; 153/153 static pages generated. Public routes and sitemap inaccessible; public blog index shows yesterday's full batch. No access link created. Private Dot room messaging unavailable.\n15 December: #22, #44, #67, #79, #82 selected; distinct savings-currency, wrong Paybill, invoice net receipt, private-car payment sequencing and plot acquisition budgeting intents. Recovery restrictions respected; no generic M-Pesa tariff targeting. Public sitemap retrieval failed; production verification pending.\n15 December verification: production READY and alias assigned; 158/158 static pages. All five previous-day titles now listed in public blog index; three individually retrieved. Today's five URLs and sitemap still inaccessible, hence needs_review. No access links created. Private Dot room direct messaging not available.\n16 December: #30, #46, #56, #63, #72 selected: UAE salary quote worksheet, merchant release controls, business bank cost audit, China supplier currency budgeting and cooperative delayed registration. No generic domestic M-Pesa fee targeting. Source-level checks passed. Prior-day #22 and #79 public articles retrieved; other routes and sitemap inaccessible. UAE corridor figures are illustrative and not repeated. No tool or lead form changes.\n16 December verification: content deployment READY; www.transfer.co.ke alias assigned; 163/163 static pages generated. All five 15 December titles listed on public blog index, two public individual articles retrieved. Today's five public URLs and sitemap retrieval failed after READY; keep needs_review. Private Dot room messaging unavailable.\n17 December: #7 recipient wallet capacity troubleshooting, #9 rent allocation and funding route, #14 retail Till versus local debit card, #29 first-transfer funding/verification and #62 freelance contract/payment onboarding. Distinct tasks; no generic M-Pesa tariff or amount-based fee page. Prior-day public routes and sitemap retrieval incomplete. Source and internal-link checks passed; production verification pending.\n17 December verification: production READY, verified alias, 168/168 static pages, all five 16 December titles on public index. Today's five individual routes and sitemap retrieval failed, so entries remain needs_review. Historical protocol file absent. No separate Dot room messaging action available.\n18 December: #12 high-value wallet safety preflight, #16 retrospective £500 monthly GBP audit, #19 US fixed-net-payout switching savings, #20 household shortfall reconciliation, #38 fee break-even. No generic domestic M-Pesa fee content or calculator change. All monetary examples are hypothetical; provider pages did not yield comparable executable account-specific standard quotes. Legacy #41 reversal, #71 private car purchase, #85 parental gift, #91 account change and #34 rate guarantee overlap existing content; left queued for consolidation review. #96–98 remain on evidence hold. Public sitemap retrieval failed. Production verification pending.\n18 December verification: production READY, verified production alias, 173/173 static pages. Public blog index now lists all five 17 December titles and four individual 17 December articles were retrieved (including #7); #62 individual retrieval unsuccessful. Today's five public URLs and sitemap remain inaccessible, including a direct DNS attempt. Keep needs_review. Reused licensed photos with specific alt text and attribution. Protocol file still missing. No private Dot messaging action available.\n19 December readout: Windsor Search Console equal nine-day windows Nov 29–Dec 7 vs Dec 9–17 (transition Dec 8 excluded): charges guide 14→157 clicks, 17,016→47,918 impressions, weighted position 8.34→6.87; calculator 6→6 clicks, 5,051→4,874 impressions, position 8.11→7.89. Observational, not causal. Do not add overlapping domestic charge pages. Queue reviewed fully: 14 deferred for overlap/recovery (#1,3,4,5,6,10,11,13,15,32,34,41,71,85); #91 updated existing legacy KPLC URL; #96–98 held. No eligible distinct new URL remains under current quality/recovery decisions. Zero new URLs today; preserve all old canonicals, fee guide and calculator code.",
   "entries": [
     {
       "number": 1,
       "title": "Read This Before Sending KSh 100,000 Through M-Pesa",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/checks-before-large-mpesa-transfer-kenya",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/checks-before-large-mpesa-transfer-kenya",
+        "https://www.transfer.co.ke/mpesa-calculator"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 2,
@@ -38,38 +44,63 @@
     {
       "number": 3,
       "title": "What Sending KSh 1,000 Every Day Through M-Pesa Could Cost You in a Year",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
+        "https://www.transfer.co.ke/mpesa-calculator"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 4,
       "title": "Is It Cheaper to Send Money Once a Week or Every Day?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
+        "https://www.transfer.co.ke/mpesa-calculator",
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 5,
       "title": "Why Sending and Withdrawing Money Can Leave You Paying Twice",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
+        "https://www.transfer.co.ke/mpesa-calculator"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 6,
       "title": "How Much Could a Kenyan Family Save by Changing How They Use M-Pesa?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 7,
@@ -140,20 +171,32 @@
     {
       "number": 10,
       "title": "How Much Do M-Pesa Charges Add to the Cost of Running a Household?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 11,
       "title": "Should You Withdraw KSh 20,000 at Once or in Smaller Amounts?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide",
+        "https://www.transfer.co.ke/mpesa-calculator"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 12,
@@ -179,11 +222,16 @@
     {
       "number": 13,
       "title": "How to Work Out Your Annual Mobile Money Expenses",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 14,
@@ -211,11 +259,17 @@
     {
       "number": 15,
       "title": "Why Small M-Pesa Charges Deserve More Attention Than You Give Them",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_recovery_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/monthly-mpesa-transaction-charges",
+        "https://www.transfer.co.ke/blog/mpesa-charges-complete-fee-guide"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: existing charge guide, calculator or monthly audit/high-value safety article serves the intent. 19 December GSC recovery readout supports keeping existing fee URLs consolidated. Not counted as published or updated."
     },
     {
       "number": 16,
@@ -576,11 +630,18 @@
     {
       "number": 32,
       "title": "Why Two People Sending £1,000 to Kenya Can Receive Different Amounts",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/compare-introductory-transfer-offer-normal-rate",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/compare-introductory-transfer-offer-normal-rate",
+        "https://www.transfer.co.ke/blog/exchange-rate-changes-during-money-transfer",
+        "https://www.transfer.co.ke/blog/transfer-fee-versus-zero-fee-break-even-kenya"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: substantial intent overlap with listed existing canonical(s). Not counted as published or updated."
     },
     {
       "number": 33,
@@ -606,11 +667,16 @@
     {
       "number": 34,
       "title": "Should You Accept a Guaranteed Exchange Rate When Sending Money to Kenya?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/exchange-rate-changes-during-money-transfer",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/exchange-rate-changes-during-money-transfer"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: substantial intent overlap with listed existing canonical(s). Not counted as published or updated."
     },
     {
       "number": 35,
@@ -746,11 +812,16 @@
     {
       "number": 41,
       "title": "I've Sent Money to the Wrong M-Pesa Number. What Should I Do?",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/how-to-reverse-mpesa-transaction",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/how-to-reverse-mpesa-transaction"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: substantial intent overlap with listed existing canonical(s). Not counted as published or updated."
     },
     {
       "number": 42,
@@ -1397,11 +1468,16 @@
     {
       "number": 71,
       "title": "Read This Before Paying for a Second-Hand Car in Kenya",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/before-paying-private-car-seller-kenya",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/before-paying-private-car-seller-kenya"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: substantial intent overlap with listed existing canonical(s). Not counted as published or updated."
     },
     {
       "number": 72,
@@ -1699,11 +1775,16 @@
     {
       "number": 85,
       "title": "What to Consider Before Transferring Land to Your Children",
-      "state": "queued",
-      "canonical": null,
+      "state": "deferred_overlap",
+      "canonical": "https://www.transfer.co.ke/blog/parents-transfer-land-into-my-name-kenya",
       "sources": [],
       "productionCommit": null,
-      "date": null
+      "date": null,
+      "existingCanonicals": [
+        "https://www.transfer.co.ke/blog/parents-transfer-land-into-my-name-kenya"
+      ],
+      "decisionDate": "2026-12-19",
+      "notes": "No new URL: substantial intent overlap with listed existing canonical(s). Not counted as published or updated."
     },
     {
       "number": 86,
@@ -1821,11 +1902,25 @@
     {
       "number": 91,
       "title": "I've Bought a House in Kenya but the KPLC Account Is Still in the Seller's Name",
-      "state": "queued",
-      "canonical": null,
-      "sources": [],
+      "state": "needs_review",
+      "canonical": "https://www.transfer.co.ke/blog/moving-houses-and-how-to-transfer-your-kplc-meter-the-right-way",
+      "sources": [
+        "https://kplc.co.ke/customer-support",
+        "https://selfservice.kplc.co.ke/",
+        "https://kplc.co.ke/faq/self-service"
+      ],
       "productionCommit": null,
-      "date": null
+      "date": "2026-12-19",
+      "hub": "kplc-tokens",
+      "photo": {
+        "source": "https://commons.wikimedia.org/wiki/File:Electric_Meter.jpg",
+        "author": "Angelsharum",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Electric_Meter.jpg",
+        "license": "CC BY-SA 3.0",
+        "alt": "An illustrative electricity meter, not a Kenya Power customer meter"
+      },
+      "action": "existing_update",
+      "notes": "Substantive rewrite of existing legacy URL (id 39); no new URL. Existing title and slug retained. Production and public verification pending."
     },
     {
       "number": 92,
